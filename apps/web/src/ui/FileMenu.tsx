@@ -21,6 +21,7 @@ const LANG_OPTIONS: ReadonlyArray<readonly [Lang, string]> = [
   ['fr', 'Français'],
   ['it', 'Italiano'],
   ['pl', 'Polski'],
+  ['lo', 'ລາວ'],
 ];
 
 /** Entrada dos componentes opcionais (OIDN, ffmpeg): só serve ao Render, então some com ele desligado na versão. */

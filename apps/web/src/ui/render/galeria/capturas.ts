@@ -38,7 +38,7 @@ export interface MedidaCaptura {
 }
 
 /** Tag BCP-47 por idioma (mesma tabela usada pelo `Intl` do resto do app). */
-const BCP47: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', de: 'de-DE', fr: 'fr-FR', it: 'it-IT', pl: 'pl-PL' };
+const BCP47: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', de: 'de-DE', fr: 'fr-FR', it: 'it-IT', pl: 'pl-PL', lo: 'lo-LA' };
 
 const UNIDADES = ['B', 'KB', 'MB', 'GB', 'TB'] as const;
 /** Base binária do tamanho de arquivo (KB = 1024 B), a mesma do gerenciador de arquivos. */

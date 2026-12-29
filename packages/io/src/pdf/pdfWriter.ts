@@ -22,7 +22,7 @@ function toBytes(s: string): Uint8Array {
 }
 
 /** Tag BCP-47 de cada idioma, usada no catálogo `/Lang` do PDF. */
-const BCP47: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', de: 'de-DE', fr: 'fr-FR', it: 'it-IT', pl: 'pl-PL' };
+const BCP47: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', de: 'de-DE', fr: 'fr-FR', it: 'it-IT', pl: 'pl-PL', lo: 'lo-LA' };
 
 /** Monta o documento: `pages` na ordem; `title` vai no dicionário de informações e `lang` no catálogo. */
 export function buildPdf(pages: PdfPageSpec[], title = 'Hestia', lang: Lang = 'pt'): Uint8Array {

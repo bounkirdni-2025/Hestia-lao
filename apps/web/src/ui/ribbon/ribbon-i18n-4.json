@@ -5,7 +5,8 @@
     "de": "Als Gruppe laden",
     "fr": "Charger comme groupe",
     "it": "Carica come gruppo",
-    "pl": "Załaduj jako grupę"
+    "pl": "Załaduj jako grupę",
+    "lo": "ໂຫຼດເປັນກຸ່ມ"
   },
   {
     "pt": "Estrutura",
@@ -13,7 +14,8 @@
     "de": "Tragwerk",
     "fr": "Structure",
     "it": "Struttura",
-    "pl": "Konstrukcja"
+    "pl": "Konstrukcja",
+    "lo": "ໂຄງສ້າງ"
   },
   {
     "pt": "Conexão",
@@ -21,7 +23,8 @@
     "de": "Verbindung",
     "fr": "Connexion",
     "it": "Connessione",
-    "pl": "Połączenie"
+    "pl": "Połączenie",
+    "lo": "ຈຸດຕໍ່"
   },
   {
     "pt": "Viga",
@@ -29,7 +32,8 @@
     "de": "Träger",
     "fr": "Poutre",
     "it": "Trave",
-    "pl": "Belka"
+    "pl": "Belka",
+    "lo": "ຄານ"
   },
   {
     "pt": "Contraventamento",
@@ -37,7 +41,8 @@
     "de": "Aussteifung",
     "fr": "Contreventement",
     "it": "Controvento",
-    "pl": "Stężenie"
+    "pl": "Stężenie",
+    "lo": "ຄ້ຳຢັນ (Brace)"
   },
   {
     "pt": "Sistema de vigas",
@@ -45,7 +50,8 @@
     "de": "Trägersystem",
     "fr": "Système de poutres",
     "it": "Sistema di travi",
-    "pl": "System belek"
+    "pl": "System belek",
+    "lo": "ລະບົບຄານ"
   },
   {
     "pt": "Treliça",
@@ -53,7 +59,8 @@
     "de": "Fachwerk",
     "fr": "Ferme",
     "it": "Capriata",
-    "pl": "Kratownica"
+    "pl": "Kratownica",
+    "lo": "ໂຄງຖັກ (Truss)"
   },
   {
     "pt": "Emenda",
@@ -61,7 +68,8 @@
     "de": "Stoß",
     "fr": "Raccord",
     "it": "Giunzione",
-    "pl": "Styk"
+    "pl": "Styk",
+    "lo": "ຈຸດຕໍ່ເສີມ (Splice)"
   },
   {
     "pt": "Fundação",
@@ -69,7 +77,8 @@
     "de": "Fundament",
     "fr": "Fondation",
     "it": "Fondazione",
-    "pl": "Fundament"
+    "pl": "Fundament",
+    "lo": "ຮາກຖານ"
   },
   {
     "pt": "Isolada",
@@ -77,7 +86,8 @@
     "de": "Einzeln",
     "fr": "Isolée",
     "it": "Isolata",
-    "pl": "Izolowany"
+    "pl": "Izolowany",
+    "lo": "ຖານແຜ່ດ່ຽວ"
   },
   {
     "pt": "Laje",
@@ -85,7 +95,8 @@
     "de": "Decke",
     "fr": "Dalle",
     "it": "Soletta",
-    "pl": "Strop"
+    "pl": "Strop",
+    "lo": "ແຜ່ນພື້ນ"
   },
   {
     "pt": "Reforço",
@@ -93,7 +104,8 @@
     "de": "Verstärkung",
     "fr": "Renfort",
     "it": "Rinforzo",
-    "pl": "Wzmocnienie"
+    "pl": "Wzmocnienie",
+    "lo": "ການເສີມກຳລັງ"
   },
   {
     "pt": "Armadura",
@@ -101,7 +113,8 @@
     "de": "Bewehrung",
     "fr": "Armature",
     "it": "Armatura",
-    "pl": "Zbrojenie"
+    "pl": "Zbrojenie",
+    "lo": "ເຫຼັກເສີມ"
   },
   {
     "pt": "Cobrimento",
@@ -109,7 +122,8 @@
     "de": "Betondeckung",
     "fr": "Enrobage",
     "it": "Copriferro",
-    "pl": "Otulina"
+    "pl": "Otulina",
+    "lo": "ໄລຍະຫຸ້ມເບຕົງ"
   },
   {
     "pt": "Área",
@@ -117,7 +131,8 @@
     "de": "Fläche",
     "fr": "Surface",
     "it": "Area",
-    "pl": "Powierzchnia"
+    "pl": "Powierzchnia",
+    "lo": "ເນື້ອທີ່"
   },
   {
     "pt": "Malha",
@@ -125,7 +140,8 @@
     "de": "Matte",
     "fr": "Treillis",
     "it": "Rete",
-    "pl": "Siatka"
+    "pl": "Siatka",
+    "lo": "ຕາໜ່າງເຫຼັກ"
   },
   {
     "pt": "Modelo analítico",
@@ -133,7 +149,8 @@
     "de": "Analysemodell",
     "fr": "Modèle analytique",
     "it": "Modello analitico",
-    "pl": "Model analityczny"
+    "pl": "Model analityczny",
+    "lo": "ແບບຈຳລອງວິເຄາະ"
   },
   {
     "pt": "Cargas",
@@ -141,7 +158,8 @@
     "de": "Lasten",
     "fr": "Charges",
     "it": "Carichi",
-    "pl": "Obciążenia"
+    "pl": "Obciążenia",
+    "lo": "ນ້ຳໜັກບັນທຸກ"
   },
   {
     "pt": "Condições de contorno",
@@ -149,7 +167,8 @@
     "de": "Randbedingungen",
     "fr": "Conditions aux limites",
     "it": "Condizioni al contorno",
-    "pl": "Warunki brzegowe"
+    "pl": "Warunki brzegowe",
+    "lo": "ເງື່ອນໄຂຂອບເຂດ"
   },
   {
     "pt": "Nível",
@@ -157,7 +176,8 @@
     "de": "Ebene",
     "fr": "Niveau",
     "it": "Livello",
-    "pl": "Poziom"
+    "pl": "Poziom",
+    "lo": "ລະດັບຊັ້ນ"
   },
   {
     "pt": "Aço",
@@ -165,7 +185,8 @@
     "de": "Stahl",
     "fr": "Acier",
     "it": "Acciaio",
-    "pl": "Stal"
+    "pl": "Stal",
+    "lo": "ເຫຼັກ"
   },
   {
     "pt": "Conexões",
@@ -173,7 +194,8 @@
     "de": "Verbindungen",
     "fr": "Connexions",
     "it": "Connessioni",
-    "pl": "Połączenia"
+    "pl": "Połączenia",
+    "lo": "ຈຸດຕໍ່"
   },
   {
     "pt": "Chapa",
@@ -181,7 +203,8 @@
     "de": "Blech",
     "fr": "Tôle",
     "it": "Lamiera",
-    "pl": "Blacha"
+    "pl": "Blacha",
+    "lo": "ແຜ່ນເຫຼັກ"
   },
   {
     "pt": "Ancoragem",
@@ -189,7 +212,8 @@
     "de": "Verankerung",
     "fr": "Ancrage",
     "it": "Ancoraggio",
-    "pl": "Zakotwienie"
+    "pl": "Zakotwienie",
+    "lo": "ສະໝໍຍຶດ"
   },
   {
     "pt": "Elementos de aço",
@@ -197,7 +221,8 @@
     "de": "Stahlelemente",
     "fr": "Éléments en acier",
     "it": "Elementi in acciaio",
-    "pl": "Elementy stalowe"
+    "pl": "Elementy stalowe",
+    "lo": "ອົງປະກອບເຫຼັກ"
   },
   {
     "pt": "Parafuso",
@@ -205,7 +230,8 @@
     "de": "Bolzen",
     "fr": "Boulon",
     "it": "Bullone",
-    "pl": "Śruba"
+    "pl": "Śruba",
+    "lo": "ນັອດ"
   },
   {
     "pt": "Solda",
@@ -213,7 +239,8 @@
     "de": "Schweißnaht",
     "fr": "Soudure",
     "it": "Saldatura",
-    "pl": "Spoina"
+    "pl": "Spoina",
+    "lo": "ຮອຍເຊື່ອມ"
   },
   {
     "pt": "Pino",
@@ -221,7 +248,8 @@
     "de": "Kopfbolzen",
     "fr": "Goujon",
     "it": "Prigioniero",
-    "pl": "Kołek"
+    "pl": "Kołek",
+    "lo": "ໝຸດເຫຼັກ (Stud)"
   },
   {
     "pt": "Entalhe",
@@ -229,7 +257,8 @@
     "de": "Ausklinkung",
     "fr": "Échancrure",
     "it": "Intaglio",
-    "pl": "Podcięcie"
+    "pl": "Podcięcie",
+    "lo": "ຮອຍບາກ"
   },
   {
     "pt": "Corte",
@@ -237,7 +266,8 @@
     "de": "Schnitt",
     "fr": "Coupe",
     "it": "Taglio",
-    "pl": "Cięcie"
+    "pl": "Cięcie",
+    "lo": "ການຕັດ"
   },
   {
     "pt": "Chanfro",
@@ -245,7 +275,8 @@
     "de": "Fase",
     "fr": "Chanfrein",
     "it": "Smusso",
-    "pl": "Fazowanie"
+    "pl": "Fazowanie",
+    "lo": "ຕັດລົບມຸມ"
   },
   {
     "pt": "Pré-moldado",
@@ -253,7 +284,8 @@
     "de": "Fertigteil",
     "fr": "Préfabriqué",
     "it": "Prefabbricato",
-    "pl": "Prefabrykat"
+    "pl": "Prefabrykat",
+    "lo": "ສຳເລັດຮູບ (Precast)"
   },
   {
     "pt": "Peças",
@@ -261,7 +293,8 @@
     "de": "Teile",
     "fr": "Pièces",
     "it": "Parti",
-    "pl": "Części"
+    "pl": "Części",
+    "lo": "ຊິ້ນສ່ວນ"
   },
   {
     "pt": "Painel",
@@ -269,7 +302,8 @@
     "de": "Paneel",
     "fr": "Panneau",
     "it": "Pannello",
-    "pl": "Panel"
+    "pl": "Panel",
+    "lo": "ແຜງ"
   },
   {
     "pt": "Divisão",
@@ -277,7 +311,8 @@
     "de": "Teilen",
     "fr": "Diviser",
     "it": "Dividi",
-    "pl": "Podziel"
+    "pl": "Podziel",
+    "lo": "ການແບ່ງ"
   },
   {
     "pt": "Dividir peça",
@@ -285,7 +320,8 @@
     "de": "Teil teilen",
     "fr": "Diviser la pièce",
     "it": "Dividi parte",
-    "pl": "Podziel część"
+    "pl": "Podziel część",
+    "lo": "ແບ່ງຊິ້ນສ່ວນ"
   },
   {
     "pt": "Juntas",
@@ -293,7 +329,8 @@
     "de": "Fugen",
     "fr": "Joints",
     "it": "Giunti",
-    "pl": "Złącza"
+    "pl": "Złącza",
+    "lo": "ຮອຍຕໍ່"
   },
   {
     "pt": "Sistemas",
@@ -301,7 +338,8 @@
     "de": "Systeme",
     "fr": "Systèmes",
     "it": "Sistemi",
-    "pl": "Systemy"
+    "pl": "Systemy",
+    "lo": "ລະບົບ"
   },
   {
     "pt": "HVAC",
@@ -309,7 +347,8 @@
     "de": "HVAC",
     "fr": "HVAC",
     "it": "HVAC",
-    "pl": "HVAC"
+    "pl": "HVAC",
+    "lo": "HVAC"
   },
   {
     "pt": "Duto",
@@ -317,7 +356,8 @@
     "de": "Kanal",
     "fr": "Gaine",
     "it": "Condotto",
-    "pl": "Przewód"
+    "pl": "Przewód",
+    "lo": "ທໍ່ລົມ"
   },
   {
     "pt": "Tubo flexível",
@@ -325,7 +365,8 @@
     "de": "Flexibler Kanal",
     "fr": "Gaine flexible",
     "it": "Condotto flessibile",
-    "pl": "Przewód elastyczny"
+    "pl": "Przewód elastyczny",
+    "lo": "ທໍ່ລົມອ່ອນ"
   },
   {
     "pt": "Difusor",
@@ -333,7 +374,8 @@
     "de": "Luftauslass",
     "fr": "Bouche d'air",
     "it": "Bocchetta d'aria",
-    "pl": "Nawiewnik"
+    "pl": "Nawiewnik",
+    "lo": "ຫົວຈ່າຍລົມ"
   },
   {
     "pt": "Mecânico",
@@ -341,7 +383,8 @@
     "de": "Mechanik",
     "fr": "Mécanique",
     "it": "Meccanica",
-    "pl": "Mechanika"
+    "pl": "Mechanika",
+    "lo": "ກົນຈັກ"
   },
   {
     "pt": "Equipamento",
@@ -349,7 +392,8 @@
     "de": "Gerät",
     "fr": "Équipement",
     "it": "Apparecchiatura",
-    "pl": "Wyposażenie"
+    "pl": "Wyposażenie",
+    "lo": "ອຸປະກອນ"
   },
   {
     "pt": "Hidráulica e tubulação",
@@ -357,7 +401,8 @@
     "de": "Sanitär und Rohrleitungen",
     "fr": "Plomberie et tuyauterie",
     "it": "Idraulica e tubazioni",
-    "pl": "Hydraulika i instalacje rurowe"
+    "pl": "Hydraulika i instalacje rurowe",
+    "lo": "ປະປາ ແລະ ທໍ່"
   },
   {
     "pt": "Tubo",
@@ -365,7 +410,8 @@
     "de": "Rohr",
     "fr": "Tuyau",
     "it": "Tubo",
-    "pl": "Rura"
+    "pl": "Rura",
+    "lo": "ທໍ່"
   },
   {
     "pt": "Aparelho sanitário",
@@ -373,7 +419,8 @@
     "de": "Sanitärarmatur",
     "fr": "Appareil sanitaire",
     "it": "Apparecchio sanitario",
-    "pl": "Urządzenie sanitarne"
+    "pl": "Urządzenie sanitarne",
+    "lo": "ສຸຂະພັນ"
   },
   {
     "pt": "Elétrico",
@@ -381,7 +428,8 @@
     "de": "Elektrotechnik",
     "fr": "Électricité",
     "it": "Elettrico",
-    "pl": "Elektryka"
+    "pl": "Elektryka",
+    "lo": "ໄຟຟ້າ"
   },
   {
     "pt": "Eletroduto",
@@ -389,7 +437,8 @@
     "de": "Leerrohr",
     "fr": "Conduit",
     "it": "Tubazione",
-    "pl": "Rura osłonowa"
+    "pl": "Rura osłonowa",
+    "lo": "ທໍ່ຮ້ອຍສາຍໄຟ"
   },
   {
     "pt": "Bandeja",
@@ -397,7 +446,8 @@
     "de": "Kabeltrasse",
     "fr": "Chemin de câbles",
     "it": "Passerella portacavi",
-    "pl": "Koryto kablowe"
+    "pl": "Koryto kablowe",
+    "lo": "ຮາງສາຍໄຟ"
   },
   {
     "pt": "Luminária",
@@ -405,7 +455,8 @@
     "de": "Leuchte",
     "fr": "Luminaire",
     "it": "Luminaria",
-    "pl": "Oprawa oświetleniowa"
+    "pl": "Oprawa oświetleniowa",
+    "lo": "ໂຄມໄຟ"
   },
   {
     "pt": "Coloca uma luminária da categoria Iluminação na planta ou no 3D; R gira 90° e Esc cancela.",
@@ -413,7 +464,8 @@
     "de": "Setzt eine Leuchte der Kategorie Beleuchtung im Grundriss oder in 3D; R dreht um 90°, Esc bricht ab.",
     "fr": "Place un luminaire de la catégorie Éclairage dans le plan ou en 3D ; R pivote de 90° et Échap annule.",
     "it": "Inserisce una lampada della categoria Illuminazione nella pianta o nel 3D; R ruota di 90° ed Esc annulla.",
-    "pl": "Umieszcza oprawę z kategorii Oświetlenie w rzucie lub w 3D; R obraca o 90°, Esc anuluje."
+    "pl": "Umieszcza oprawę z kategorii Oświetlenie w rzucie lub w 3D; R obraca o 90°, Esc anuluje.",
+    "lo": "ວາງໂຄມໄຟໃນໝວດໝູ່ແສງສະຫວ່າງລົງໃນແຜນຜັງ ຫຼື 3D; ກົດ R ເພື່ອໝຸນ 90° ແລະ Esc ເພື່ອຍົກເລີກ."
   },
   {
     "pt": "Só em planta ou 3D.",
@@ -421,7 +473,8 @@
     "de": "Nur in Grundriss oder 3D.",
     "fr": "Uniquement en plan ou en 3D.",
     "it": "Solo in pianta o in 3D.",
-    "pl": "Tylko w rzucie lub w 3D."
+    "pl": "Tylko w rzucie lub w 3D.",
+    "lo": "ໃຊ້ໄດ້ສະເພາະໃນແຜນຜັງ ຫຼື 3D."
   },
   {
     "pt": "Analisar",
@@ -429,7 +482,8 @@
     "de": "Analysieren",
     "fr": "Analyser",
     "it": "Analizza",
-    "pl": "Analizuj"
+    "pl": "Analizuj",
+    "lo": "ວິເຄາະ"
   },
   {
     "pt": "Espaços e zonas",
@@ -437,7 +491,8 @@
     "de": "Räume und Zonen",
     "fr": "Espaces et zones",
     "it": "Spazi e zone",
-    "pl": "Przestrzenie i strefy"
+    "pl": "Przestrzenie i strefy",
+    "lo": "ພື້ນທີ່ ແລະ ໂຊນ"
   },
   {
     "pt": "Espaço",
@@ -445,7 +500,8 @@
     "de": "Raum",
     "fr": "Espace",
     "it": "Spazio",
-    "pl": "Przestrzeń"
+    "pl": "Przestrzeń",
+    "lo": "ພື້ນທີ່"
   },
   {
     "pt": "Zona",
@@ -453,7 +509,8 @@
     "de": "Zone",
     "fr": "Zone",
     "it": "Zona",
-    "pl": "Strefa"
+    "pl": "Strefa",
+    "lo": "ໂຊນ"
   },
   {
     "pt": "Relatórios e tabelas",
@@ -461,7 +518,8 @@
     "de": "Berichte und Listen",
     "fr": "Rapports et nomenclatures",
     "it": "Report e abachi",
-    "pl": "Raporty i zestawienia"
+    "pl": "Raporty i zestawienia",
+    "lo": "ລາຍງານ ແລະ ຕາຕະລາງ"
   },
   {
     "pt": "Relatório de carga",
@@ -469,7 +527,8 @@
     "de": "Lastbericht",
     "fr": "Rapport de charges",
     "it": "Report dei carichi",
-    "pl": "Raport obciążeń"
+    "pl": "Raport obciążeń",
+    "lo": "ລາຍງານພາລະໂຫຼດ"
   },
   {
     "pt": "Tabela de carga",
@@ -477,7 +536,8 @@
     "de": "Lastliste",
     "fr": "Nomenclature des charges",
     "it": "Abaco dei carichi",
-    "pl": "Zestawienie obciążeń"
+    "pl": "Zestawienie obciążeń",
+    "lo": "ຕາຕະລາງພາລະໂຫຼດ"
   },
   {
     "pt": "Energia",
@@ -485,7 +545,8 @@
     "de": "Energie",
     "fr": "Énergie",
     "it": "Energia",
-    "pl": "Energia"
+    "pl": "Energia",
+    "lo": "ພະລັງງານ"
   },
   {
     "pt": "Otimização de energia",
@@ -493,7 +554,8 @@
     "de": "Energieoptimierung",
     "fr": "Optimisation énergétique",
     "it": "Ottimizzazione energetica",
-    "pl": "Optymalizacja energetyczna"
+    "pl": "Optymalizacja energetyczna",
+    "lo": "ການປັບປຸງປະສິດທິພາບພະລັງງານ"
   },
   {
     "pt": "Verificação",
@@ -501,7 +563,8 @@
     "de": "Prüfung",
     "fr": "Vérification",
     "it": "Verifica",
-    "pl": "Sprawdzenie"
+    "pl": "Sprawdzenie",
+    "lo": "ການກວດສອບ"
   },
   {
     "pt": "Verificar sistemas",
@@ -509,7 +572,8 @@
     "de": "Systeme prüfen",
     "fr": "Vérifier les systèmes",
     "it": "Verifica sistemi",
-    "pl": "Sprawdź systemy"
+    "pl": "Sprawdź systemy",
+    "lo": "ກວດສອບລະບົບ"
   },
   {
     "pt": "Massa e terreno",
@@ -517,7 +581,8 @@
     "de": "Massen und Gelände",
     "fr": "Volumes et site",
     "it": "Volumetria e sito",
-    "pl": "Bryły i teren"
+    "pl": "Bryły i teren",
+    "lo": "ມວນສານ ແລະ ພູມສັນຖານ"
   },
   {
     "pt": "Modelo de massa",
@@ -525,7 +590,8 @@
     "de": "Konzeptmasse",
     "fr": "Masse conceptuelle",
     "it": "Massa concettuale",
-    "pl": "Bryła koncepcyjna"
+    "pl": "Bryła koncepcyjna",
+    "lo": "ແບບຈຳລອງມວນສານ"
   },
   {
     "pt": "Mostrar massa",
@@ -533,7 +599,8 @@
     "de": "Masse anzeigen",
     "fr": "Afficher la masse",
     "it": "Mostra massa",
-    "pl": "Pokaż bryłę"
+    "pl": "Pokaż bryłę",
+    "lo": "ສະແດງມວນສານ"
   },
   {
     "pt": "Massa no local",
@@ -541,7 +608,8 @@
     "de": "Masse vor Ort",
     "fr": "Masse sur place",
     "it": "Massa sul posto",
-    "pl": "Bryła w miejscu"
+    "pl": "Bryła w miejscu",
+    "lo": "ສ້າງມວນສານໃນຕຳແໜ່ງ"
   },
   {
     "pt": "Colocar massa",
@@ -549,7 +617,8 @@
     "de": "Masse platzieren",
     "fr": "Placer la masse",
     "it": "Posiziona massa",
-    "pl": "Umieść bryłę"
+    "pl": "Umieść bryłę",
+    "lo": "ວາງມວນສານ"
   },
   {
     "pt": "Modelo por massa",
@@ -557,7 +626,8 @@
     "de": "Modellierung nach Fläche",
     "fr": "Modèle par face",
     "it": "Modello per faccia",
-    "pl": "Model według powierzchni"
+    "pl": "Model według powierzchni",
+    "lo": "ສ້າງແບບຕາມໜ້າຜິວ"
   },
   {
     "pt": "Parede por face",
@@ -565,7 +635,8 @@
     "de": "Wand über Fläche",
     "fr": "Mur par face",
     "it": "Parete per faccia",
-    "pl": "Ściana po powierzchni"
+    "pl": "Ściana po powierzchni",
+    "lo": "ຝາຜະໜັງຕາມໜ້າຜິວ"
   },
   {
     "pt": "Forro por face",
@@ -573,7 +644,8 @@
     "de": "Decke über Fläche",
     "fr": "Plafond par face",
     "it": "Soffitto per faccia",
-    "pl": "Sufit po powierzchni"
+    "pl": "Sufit po powierzchni",
+    "lo": "ເພດານຕາມໜ້າຜິວ"
   },
   {
     "pt": "Terreno",
@@ -581,7 +653,8 @@
     "de": "Gelände",
     "fr": "Site",
     "it": "Sito",
-    "pl": "Teren"
+    "pl": "Teren",
+    "lo": "ພື້ນທີ່ດິນ"
   },
   {
     "pt": "Subdivisão",
@@ -589,7 +662,8 @@
     "de": "Teilbereich",
     "fr": "Sous-région",
     "it": "Sottoregione",
-    "pl": "Podregion"
+    "pl": "Podregion",
+    "lo": "ແບ່ງຂອບເຂດຍ່ອຍ"
   },
   {
     "pt": "Plataforma",
@@ -597,7 +671,8 @@
     "de": "Gebäudeplatte",
     "fr": "Plate-forme de bâtiment",
     "it": "Piattaforma edificio",
-    "pl": "Platforma budynku"
+    "pl": "Platforma budynku",
+    "lo": "ແທ່ນພື້ນອາຄານ (Pad)"
   },
   {
     "pt": "Componente de terreno",
@@ -605,7 +680,8 @@
     "de": "Geländekomponente",
     "fr": "Composant de site",
     "it": "Componente del sito",
-    "pl": "Komponent terenu"
+    "pl": "Komponent terenu",
+    "lo": "ອົງປະກອບພື້ນທີ່ດິນ"
   },
   {
     "pt": "Linhas de propriedade",
@@ -613,7 +689,8 @@
     "de": "Grundstücksgrenzen",
     "fr": "Limites de propriété",
     "it": "Linee di proprietà",
-    "pl": "Linie własności"
+    "pl": "Linie własności",
+    "lo": "ເສັ້ນເຂດແດນທີ່ດິນ"
   },
   {
     "pt": "Colaborar",
@@ -621,7 +698,8 @@
     "de": "Zusammenarbeiten",
     "fr": "Collaborer",
     "it": "Collabora",
-    "pl": "Współpracuj"
+    "pl": "Współpracuj",
+    "lo": "ຮ່ວມມື"
   },
   {
     "pt": "Comunicar",
@@ -629,7 +707,8 @@
     "de": "Kommunizieren",
     "fr": "Communiquer",
     "it": "Comunica",
-    "pl": "Komunikuj"
+    "pl": "Komunikuj",
+    "lo": "ສື່ສານ"
   },
   {
     "pt": "Gerenciar colaboração",
@@ -637,7 +716,8 @@
     "de": "Zusammenarbeit verwalten",
     "fr": "Gérer la collaboration",
     "it": "Gestisci collaborazione",
-    "pl": "Zarządzaj współpracą"
+    "pl": "Zarządzaj współpracą",
+    "lo": "ຈັດການການຮ່ວມມື"
   },
   {
     "pt": "Conjuntos de trabalho",
@@ -645,7 +725,8 @@
     "de": "Arbeitssätze",
     "fr": "Sous-projets",
     "it": "Set di lavoro",
-    "pl": "Zestawy robocze"
+    "pl": "Zestawy robocze",
+    "lo": "ຊຸດວຽກ (Worksets)"
   },
   {
     "pt": "Opções de design",
@@ -653,7 +734,8 @@
     "de": "Entwurfsoptionen",
     "fr": "Options de conception",
     "it": "Opzioni di progetto",
-    "pl": "Opcje projektu"
+    "pl": "Opcje projektu",
+    "lo": "ທາງເລືອກການອອກແບບ"
   },
   {
     "pt": "Coordenar",
@@ -661,7 +743,8 @@
     "de": "Koordinieren",
     "fr": "Coordonner",
     "it": "Coordina",
-    "pl": "Koordynuj"
+    "pl": "Koordynuj",
+    "lo": "ປະສານງານ"
   },
   {
     "pt": "Copiar/monitorar",
@@ -669,7 +752,8 @@
     "de": "Kopieren/Überwachen",
     "fr": "Copier/Surveiller",
     "it": "Copia/Monitora",
-    "pl": "Kopiuj/Monitoruj"
+    "pl": "Kopiuj/Monitoruj",
+    "lo": "ຄັດລອກ/ຕິດຕາມ"
   },
   {
     "pt": "Verificar interferências",
@@ -677,7 +761,8 @@
     "de": "Kollisionen prüfen",
     "fr": "Vérifier les interférences",
     "it": "Verifica interferenze",
-    "pl": "Sprawdź kolizje"
+    "pl": "Sprawdź kolizje",
+    "lo": "ກວດສອບການຊົນກັນ (Clash)"
   },
   {
     "pt": "Suplementos",
@@ -685,7 +770,8 @@
     "de": "Zusatzmodule",
     "fr": "Compléments",
     "it": "Componenti aggiuntivi",
-    "pl": "Dodatki"
+    "pl": "Dodatki",
+    "lo": "ສ່ວນເສີມ (Add-Ins)"
   },
   {
     "pt": "Ferramentas externas",
@@ -693,7 +779,8 @@
     "de": "Externe Werkzeuge",
     "fr": "Outils externes",
     "it": "Strumenti esterni",
-    "pl": "Narzędzia zewnętrzne"
+    "pl": "Narzędzia zewnętrzne",
+    "lo": "ເຄື່ອງມືພາຍນອກ"
   },
   {
     "pt": "Modificar",
@@ -701,7 +788,8 @@
     "de": "Ändern",
     "fr": "Modifier",
     "it": "Modifica",
-    "pl": "Modyfikuj"
+    "pl": "Modyfikuj",
+    "lo": "ແກ້ໄຂ"
   },
   {
     "pt": "Colocar",
@@ -709,7 +797,8 @@
     "de": "Platzieren",
     "fr": "Placer",
     "it": "Posiziona",
-    "pl": "Umieść"
+    "pl": "Umieść",
+    "lo": "ວາງ"
   },
   {
     "pt": "Copiar só vale para paredes, pisos, lajes, telhados, escadas, rampas, ambientes e aberturas hospedadas (com a parede selecionada).",
@@ -717,7 +806,8 @@
     "de": "Kopieren funktioniert nur für Wände, Böden, Decken, Dächer, Treppen, Rampen, Räume und gehostete Öffnungen (mit ausgewählter Wand).",
     "fr": "Copier ne fonctionne que pour les murs, sols, dalles, toits, escaliers, rampes, pièces et ouvertures hébergées (avec le mur hôte sélectionné).",
     "it": "Copia vale solo per muri, pavimenti, solai, tetti, scale, rampe, ambienti e aperture ospitate (con il muro ospite selezionato).",
-    "pl": "Kopiowanie działa tylko dla ścian, podłóg, stropów, dachów, schodów, ramp, pomieszczeń i osadzonych otworów (z wybraną ścianą)."
+    "pl": "Kopiowanie działa tylko dla ścian, podłóg, stropów, dachów, schodów, ramp, pomieszczeń i osadzonych otworów (z wybraną ścianą).",
+    "lo": "ການຄັດລອກໃຊ້ໄດ້ສະເພາະກັບຝາຜະໜັງ, ພື້ນ, ແຜ່ນພື້ນ, ຫຼັງຄາ, ຂັ້ນໄດ, ທາງລາດ, ຫ້ອງ ແລະ ຊ່ອງເປີດທີ່ຕິດຢູ່ກັບຝາ (ໂດຍຕ້ອງເລືອກຝາຜະໜັງໄວ້)."
   },
   {
     "pt": "Recortar só vale para paredes, pisos, lajes, telhados, escadas, rampas, ambientes e aberturas hospedadas (com a parede selecionada).",
@@ -725,7 +815,8 @@
     "de": "Ausschneiden funktioniert nur für Wände, Böden, Decken, Dächer, Treppen, Rampen, Räume und gehostete Öffnungen (mit ausgewählter Wand).",
     "fr": "Couper ne fonctionne que pour les murs, sols, dalles, toits, escaliers, rampes, pièces et ouvertures hébergées (avec le mur hôte sélectionné).",
     "it": "Taglia vale solo per muri, pavimenti, solai, tetti, scale, rampe, ambienti e aperture ospitate (con il muro ospite selezionato).",
-    "pl": "Wycinanie działa tylko dla ścian, podłóg, stropów, dachów, schodów, ramp, pomieszczeń i osadzonych otworów (z wybraną ścianą)."
+    "pl": "Wycinanie działa tylko dla ścian, podłóg, stropów, dachów, schodów, ramp, pomieszczeń i osadzonych otworów (z wybraną ścianą).",
+    "lo": "ການຕັດຍ້າຍໃຊ້ໄດ້ສະເພາະກັບຝາຜະໜັງ, ພື້ນ, ແຜ່ນພື້ນ, ຫຼັງຄາ, ຂັ້ນໄດ, ທາງລາດ, ຫ້ອງ ແລະ ຊ່ອງເປີດທີ່ຕິດຢູ່ກັບຝາ (ໂດຍຕ້ອງເລືອກຝາຜະໜັງໄວ້)."
   },
   {
     "pt": "Cria Norte, Sul, Leste e Oeste em volta de tudo o que está no projeto: paredes, escadas, guarda-corpos, lajes, telhados... (substitui as de mesmo nome).",
@@ -733,7 +824,8 @@
     "de": "Erstellt Nord-, Süd-, Ost- und Westansichten um alles im Projekt: Wände, Treppen, Geländer, Decken, Dächer... (ersetzt gleichnamige Ansichten).",
     "fr": "Crée les élévations Nord, Sud, Est et Ouest autour de tout ce qui est dans le projet : murs, escaliers, garde-corps, dalles, toits... (remplace celles portant le même nom).",
     "it": "Crea i prospetti Nord, Sud, Est e Ovest attorno a tutto ciò che è nel progetto: muri, scale, parapetti, solai, tetti... (sostituisce quelli con lo stesso nome).",
-    "pl": "Tworzy widoki północny, południowy, wschodni i zachodni wokół wszystkiego w projekcie: ścian, schodów, balustrad, stropów, dachów... (zastępuje widoki o tej samej nazwie)."
+    "pl": "Tworzy widoki północny, południowy, wschodni i zachodni wokół wszystkiego w projekcie: ścian, schodów, balustrad, stropów, dachów... (zastępuje widoki o tej samej nazwie).",
+    "lo": "ສ້າງມຸມມອງທິດເໜືອ, ໃຕ້, ຕາເວັນອອກ ແລະ ຕາເວັນຕົກອ້ອມຮອບທຸກຢ່າງໃນໂປຣເຈັກ: ຝາຜະໜັງ, ຂັ້ນໄດ, ຮາວກັນຕົກ, ແຜ່ນພື້ນ, ຫຼັງຄາ... (ແທນທີ່ຊື່ດຽວກັນ)."
   },
   {
     "pt": "Conecta programas externos (como o renderizador) ao modelo.",
@@ -741,7 +833,8 @@
     "de": "Verbindet externe Programme (wie den Renderer) mit dem Modell.",
     "fr": "Connecte des programmes externes (comme le moteur de rendu) au modèle.",
     "it": "Collega programmi esterni (come il renderizzatore) al modello.",
-    "pl": "Łączy programy zewnętrzne (takie jak renderer) z modelem."
+    "pl": "Łączy programy zewnętrzne (takie jak renderer) z modelem.",
+    "lo": "ເຊື່ອມຕໍ່ໂປຣແກຣມພາຍນອກ (ເຊັ່ນ ໂປຣແກຣມ Render) ເຂົ້າກັບແບບຈຳລອງ."
   },
   {
     "pt": "Guarda-corpo da escada ou rampa",
@@ -749,7 +842,8 @@
     "de": "Geländer der Treppe oder Rampe",
     "fr": "Garde-corps de l'escalier ou de la rampe",
     "it": "Parapetto della scala o della rampa",
-    "pl": "Balustrada schodów lub rampy"
+    "pl": "Balustrada schodów lub rampy",
+    "lo": "ຮາວກັນຕົກຂອງຂັ້ນໄດ ຫຼື ທາງລາດ"
   },
   {
     "pt": "Cria um guarda-corpo nos dois lados da escada ou rampa selecionada.",
@@ -757,7 +851,8 @@
     "de": "Erstellt ein Geländer auf beiden Seiten der gewählten Treppe oder Rampe.",
     "fr": "Crée un garde-corps des deux côtés de l'escalier ou de la rampe sélectionné.",
     "it": "Crea un parapetto su entrambi i lati della scala o della rampa selezionata.",
-    "pl": "Tworzy balustradę po obu stronach wybranych schodów lub rampy."
+    "pl": "Tworzy balustradę po obu stronach wybranych schodów lub rampy.",
+    "lo": "ສ້າງຮາວກັນຕົກທັງສອງຂ້າງຂອງຂັ້ນໄດ ຫຼື ທາງລາດທີ່ເລືອກ."
   },
   {
     "pt": "Selecione uma escada ou uma rampa.",
@@ -765,7 +860,8 @@
     "de": "Wählen Sie eine Treppe oder eine Rampe aus.",
     "fr": "Sélectionnez un escalier ou une rampe.",
     "it": "Selezionare una scala o una rampa.",
-    "pl": "Zaznacz schody lub rampę."
+    "pl": "Zaznacz schody lub rampę.",
+    "lo": "ເລືອກຂັ້ນໄດ ຫຼື ທາງລາດ."
   },
   {
     "pt": "Da escada ou rampa selecionada",
@@ -773,7 +869,8 @@
     "de": "Von der gewählten Treppe oder Rampe",
     "fr": "De l'escalier ou de la rampe sélectionné",
     "it": "Dalla scala o rampa selezionata",
-    "pl": "Z wybranych schodów lub rampy"
+    "pl": "Z wybranych schodów lub rampy",
+    "lo": "ຈາກຂັ້ນໄດ ຫຼື ທາງລາດທີ່ເລືອກ"
   },
   {
     "pt": "Selecione um elemento de um só tipo (parede, porta, janela, piso, laje, forro, telhado, pilar, viga ou sapata).",
@@ -781,7 +878,8 @@
     "de": "Wählen Sie ein Element eines einzigen Typs aus (Wand, Tür, Fenster, Boden, Geschossdecke, Decke, Dach, Stütze, Träger oder Fundament).",
     "fr": "Sélectionnez un élément d'un seul type (mur, porte, fenêtre, sol, dalle, plafond, toit, poteau, poutre ou semelle).",
     "it": "Selezionare un elemento di un solo tipo (muro, porta, finestra, pavimento, solaio, controsoffitto, tetto, pilastro, trave o plinto).",
-    "pl": "Wybierz element jednego typu (ściana, drzwi, okno, podłoga, płyta, sufit, dach, słup, belka lub stopa)."
+    "pl": "Wybierz element jednego typu (ściana, drzwi, okno, podłoga, płyta, sufit, dach, słup, belka lub stopa).",
+    "lo": "ເລືອກອົງປະກອບພຽງປະເພດດຽວ (ຝາຜະໜັງ, ປະຕູ, ປ່ອງຢ້ຽມ, ພື້ນ, ແຜ່ນພື້ນ, ເພດານ, ຫຼັງຄາ, ເສົາ, ຄານ ຫຼື ຖານຮາກ)."
   },
   {
     "pt": "Tabela de pilares",
@@ -789,7 +887,8 @@
     "de": "Stützenliste",
     "fr": "Nomenclature de poteaux",
     "it": "Abaco pilastri",
-    "pl": "Zestawienie słupów"
+    "pl": "Zestawienie słupów",
+    "lo": "ຕາຕະລາງເສົາ"
   },
   {
     "pt": "Tabela de vigas",
@@ -797,7 +896,8 @@
     "de": "Trägerliste",
     "fr": "Nomenclature de poutres",
     "it": "Abaco travi",
-    "pl": "Zestawienie belek"
+    "pl": "Zestawienie belek",
+    "lo": "ຕາຕະລາງຄານ"
   },
   {
     "pt": "Tabela de sapatas",
@@ -805,7 +905,8 @@
     "de": "Fundamentliste",
     "fr": "Nomenclature de semelles",
     "it": "Abaco plinti",
-    "pl": "Zestawienie stóp"
+    "pl": "Zestawienie stóp",
+    "lo": "ຕາຕະລາງຖານຮາກ"
   },
   {
     "pt": "Insere um pilar estrutural no projeto.",
@@ -813,7 +914,8 @@
     "de": "Fügt eine Tragwerksstütze in das Projekt ein.",
     "fr": "Insère un poteau structurel dans le projet.",
     "it": "Inserisce un pilastro strutturale nel progetto.",
-    "pl": "Wstawia słup konstrukcyjny do projektu."
+    "pl": "Wstawia słup konstrukcyjny do projektu.",
+    "lo": "ເພີ່ມເສົາໂຄງສ້າງລົງໃນໂປຣເຈັກ."
   },
   {
     "pt": "Desenha uma viga estrutural entre dois pontos.",
@@ -821,7 +923,8 @@
     "de": "Zeichnet einen Tragwerksträger zwischen zwei Punkten.",
     "fr": "Dessine une poutre structurelle entre deux points.",
     "it": "Disegna una trave strutturale tra due punti.",
-    "pl": "Rysuje belkę konstrukcyjną między dwoma punktami."
+    "pl": "Rysuje belkę konstrukcyjną między dwoma punktami.",
+    "lo": "ແຕ້ມຄານໂຄງສ້າງລະຫວ່າງສອງຈຸດ."
   },
   {
     "pt": "Sapata",
@@ -829,7 +932,8 @@
     "de": "Einzelfundament",
     "fr": "Semelle",
     "it": "Plinto",
-    "pl": "Stopa"
+    "pl": "Stopa",
+    "lo": "ຖານຮາກ (Footing)"
   },
   {
     "pt": "Insere uma sapata isolada sob um pilar ou livre no projeto.",
@@ -837,7 +941,8 @@
     "de": "Fügt ein Einzelfundament unter einer Stütze oder frei im Projekt ein.",
     "fr": "Insère une semelle isolée sous un poteau ou libre dans le projet.",
     "it": "Inserisce un plinto isolato sotto un pilastro o libero nel progetto.",
-    "pl": "Wstawia stopę fundamentową pod słupem lub swobodnie w projekcie."
+    "pl": "Wstawia stopę fundamentową pod słupem lub swobodnie w projekcie.",
+    "lo": "ເພີ່ມຖານແຜ່ດ່ຽວໃຕ້ເສົາ ຫຼື ວາງອິດສະຫຼະໃນໂປຣເຈັກ."
   },
   {
     "pt": "Editar tipo",
@@ -845,7 +950,8 @@
     "de": "Typ bearbeiten",
     "fr": "Modifier le type",
     "it": "Modifica tipo",
-    "pl": "Edytuj typ"
+    "pl": "Edytuj typ",
+    "lo": "ແກ້ໄຂປະເພດ"
   },
   {
     "pt": "Abre o diálogo de propriedades de tipo da seleção estrutural.",
@@ -853,7 +959,8 @@
     "de": "Öffnet den Dialog für Typeneigenschaften der Tragwerksauswahl.",
     "fr": "Ouvre la boîte de dialogue des propriétés de type de la sélection structurelle.",
     "it": "Apre la finestra delle proprietà del tipo della selezione strutturale.",
-    "pl": "Otwiera okno właściwości typu wybranego elementu konstrukcyjnego."
+    "pl": "Otwiera okno właściwości typu wybranego elementu konstrukcyjnego.",
+    "lo": "ເປີດໜ້າຕ່າງຄຸນສົມບັດປະເພດຂອງອົງປະກອບໂຄງສ້າງທີ່ເລືອກ."
   },
   {
     "pt": "Girar 90°",
@@ -861,7 +968,8 @@
     "de": "Um 90° drehen",
     "fr": "Pivoter de 90°",
     "it": "Ruota di 90°",
-    "pl": "Obróć o 90°"
+    "pl": "Obróć o 90°",
+    "lo": "ໝຸນ 90°"
   },
   {
     "pt": "Gira 90 graus a rotação do pilar ou sapata (na colocação ou nos selecionados).",
@@ -869,7 +977,8 @@
     "de": "Dreht die Stütze oder das Fundament um 90 Grad (beim Platzieren oder für ausgewählte Elemente).",
     "fr": "Fait pivoter le poteau ou la semelle de 90 degrés (lors du placement ou pour les éléments sélectionnés).",
     "it": "Ruota di 90 gradi il pilastro o il plinto (in fase di posizionamento o per quelli selezionati).",
-    "pl": "Obraca słup lub stopę o 90 stopni (podczas wstawiania lub dla zaznaczonych)."
+    "pl": "Obraca słup lub stopę o 90 stopni (podczas wstawiania lub dla zaznaczonych).",
+    "lo": "ໝຸນເສົາ ຫຼື ຖານຮາກ 90 ອົງສາ (ຕອນວາງ ຫຼື ສຳລັບໂຕທີ່ເລືອກໄວ້)."
   },
   {
     "pt": "Selecione pilares ou sapatas para girar.",
@@ -877,7 +986,8 @@
     "de": "Wählen Sie Stützen oder Fundamente zum Drehen aus.",
     "fr": "Sélectionnez des poteaux ou des semelles à faire pivoter.",
     "it": "Selezionare pilastri o plinti da ruotare.",
-    "pl": "Wybierz słupy lub stopy do obrócenia."
+    "pl": "Wybierz słupy lub stopy do obrócenia.",
+    "lo": "ເລືອກເສົາ ຫຼື ຖານຮາກເພື່ອໝຸນ."
   },
   {
     "pt": "Nos pilares",
@@ -885,7 +995,8 @@
     "de": "An den Stützen",
     "fr": "Aux poteaux",
     "it": "Sui pilastri",
-    "pl": "Na słupach"
+    "pl": "Na słupach",
+    "lo": "ທີ່ເສົາ"
   },
   {
     "pt": "Insere sapatas isoladas alinhadas aos pilares do nível ativo.",
@@ -893,7 +1004,8 @@
     "de": "Platziert Einzelfundamente ausgerichtet an den Stützen der aktiven Ebene.",
     "fr": "Place des semelles isolées alignées sur les poteaux du niveau actif.",
     "it": "Inserisce plinti isolati allineati ai pilastri del livello attivo.",
-    "pl": "Wstawia stopy fundamentowe wyrównane do słupów aktywnego poziomu."
+    "pl": "Wstawia stopy fundamentowe wyrównane do słupów aktywnego poziomu.",
+    "lo": "ເພີ່ມຖານແຜ່ດ່ຽວໃຫ້ກົງແນວກັບເສົາໃນຊັ້ນທີ່ໃຊ້ງານຢູ່."
   },
   {
     "pt": "Pilares estruturais",
@@ -901,7 +1013,8 @@
     "de": "Tragwerksstützen",
     "fr": "Poteaux structurels",
     "it": "Pilastri strutturali",
-    "pl": "Słupy konstrukcyjne"
+    "pl": "Słupy konstrukcyjne",
+    "lo": "ເສົາໂຄງສ້າງ"
   },
   {
     "pt": "Quadro estrutural (Vigas)",
@@ -909,7 +1022,8 @@
     "de": "Tragwerksrahmen (Träger)",
     "fr": "Ossature (Poutres)",
     "it": "Telaio strutturale (Travi)",
-    "pl": "Rama konstrukcyjna (Belki)"
+    "pl": "Rama konstrukcyjna (Belki)",
+    "lo": "ໂຄງຄານ (Structural Framing)"
   },
   {
     "pt": "Fundações estruturais",
@@ -917,7 +1031,8 @@
     "de": "Tragwerksfundamente",
     "fr": "Fondations structurelles",
     "it": "Fondazioni strutturali",
-    "pl": "Fundamenty konstrukcyjne"
+    "pl": "Fundamenty konstrukcyjne",
+    "lo": "ຮາກຖານໂຄງສ້າງ"
   },
   {
     "pt": "Parede estrutural",
@@ -925,7 +1040,8 @@
     "de": "Tragende Wand",
     "fr": "Mur structurel",
     "it": "Muro strutturale",
-    "pl": "Ściana konstrukcyjna"
+    "pl": "Ściana konstrukcyjna",
+    "lo": "ຝາຜະໜັງໂຄງສ້າງ"
   },
   {
     "pt": "Piso estrutural",
@@ -933,7 +1049,8 @@
     "de": "Tragende Geschossdecke",
     "fr": "Sol structurel",
     "it": "Pavimento strutturale",
-    "pl": "Podłoga konstrukcyjna"
+    "pl": "Podłoga konstrukcyjna",
+    "lo": "ພື້ນໂຄງສ້າງ"
   },
   {
     "pt": "Ligação",
@@ -941,7 +1058,8 @@
     "de": "Verbindung",
     "fr": "Connexion",
     "it": "Connessione",
-    "pl": "Połączenie"
+    "pl": "Połączenie",
+    "lo": "ຈຸດເຊື່ອມຕໍ່"
   },
   {
     "pt": "Vergalhão",
@@ -949,7 +1067,8 @@
     "de": "Bewehrungsstab",
     "fr": "Armature",
     "it": "Armatura",
-    "pl": "Pręt zbrojeniowy"
+    "pl": "Pręt zbrojeniowy",
+    "lo": "ເຫຼັກເສັ້ນ (Rebar)"
   },
   {
     "pt": "Caminho",
@@ -957,7 +1076,8 @@
     "de": "Pfad",
     "fr": "Chemin",
     "it": "Percorso",
-    "pl": "Ścieżka"
+    "pl": "Ścieżka",
+    "lo": "ເສັ້ນທາງ"
   },
   {
     "pt": "Linha do modelo",
@@ -965,7 +1085,8 @@
     "de": "Modelllinie",
     "fr": "Ligne de modèle",
     "it": "Linea di modello",
-    "pl": "Linia modelu"
+    "pl": "Linia modelu",
+    "lo": "ເສັ້ນແບບຈຳລອງ"
   },
   {
     "pt": "Grupo de modelos",
@@ -973,7 +1094,8 @@
     "de": "Modellgruppe",
     "fr": "Groupe de modèles",
     "it": "Gruppo di modelli",
-    "pl": "Grupa modeli"
+    "pl": "Grupa modeli",
+    "lo": "ກຸ່ມແບບຈຳລອງ"
   },
   {
     "pt": "Shaft",
@@ -981,7 +1103,8 @@
     "de": "Schacht",
     "fr": "Trémie",
     "it": "Cavedio",
-    "pl": "Szyb"
+    "pl": "Szyb",
+    "lo": "ຊ່ອງທໍ່ແນວຕັ້ງ (Shaft)"
   },
   {
     "pt": "Eixo",
@@ -989,7 +1112,8 @@
     "de": "Raster",
     "fr": "Quadrillage",
     "it": "Griglia",
-    "pl": "Oś"
+    "pl": "Oś",
+    "lo": "ເສັ້ນແກນ (Grid)"
   },
   {
     "pt": "Famílias de etiquetas",
@@ -997,7 +1121,8 @@
     "de": "Beschriftungstypen",
     "fr": "Types d'étiquette",
     "it": "Tipi di etichetta",
-    "pl": "Typy etykiet"
+    "pl": "Typy etykiet",
+    "lo": "ປະເພດປ້າຍຊື່ (Tag)"
   },
   {
     "pt": "Modelo de rótulo com parâmetros, contorno (círculo, hexágono, retângulo) e tamanho em mm de papel.",
@@ -1005,7 +1130,8 @@
     "de": "Beschriftungsformat mit Parametern, Umriss (Kreis, Sechseck, Rechteck) und Größe in Papier-mm.",
     "fr": "Modèle d'étiquette avec paramètres, contour (cercle, hexagone, rectangle) et taille en mm papier.",
     "it": "Modello di etichetta con parametri, contorno (cerchio, esagono, rettangolo) e dimensione in mm carta.",
-    "pl": "Szablon etykiety z parametrami, obrysem (koło, sześciokąt, prostokąt) i rozmiarem w mm papieru."
+    "pl": "Szablon etykiety z parametrami, obrysem (koło, sześciokąt, prostokąt) i rozmiarem w mm papieru.",
+    "lo": "ແບບປ້າຍຊື່ພ້ອມພາຣາມິເຕີ, ຂອບ (ວົງມົນ, ຫົກແຈ, ສີ່ແຈສາກ) ແລະ ຂະໜາດເປັນ ມມ ເທິງໜ້າເຈ້ຍ."
   },
   {
     "pt": "Numerar marcas",
@@ -1013,7 +1139,8 @@
     "de": "Marken nummerieren",
     "fr": "Numéroter les marques",
     "it": "Numera contrassegni",
-    "pl": "Numeruj oznaczenia"
+    "pl": "Numeruj oznaczenia",
+    "lo": "ໃສ່ເລກໝາຍ (Mark)"
   },
   {
     "pt": "Numera automaticamente P01, J01… nas portas e janelas sem marca e verifica duplicatas.",
@@ -1021,7 +1148,8 @@
     "de": "Nummeriert automatisch P01, J01… an unmarkierten Türen und Fenstern und prüft Duplikate.",
     "fr": "Numérote automatiquement P01, J01… sur les portes et fenêtres sans marque et vérifie les doublons.",
     "it": "Numera automaticamente P01, J01… su porte e finestre senza contrassegno e verifica i duplicati.",
-    "pl": "Automatycznie numeruje P01, J01… w nieoznaczonych drzwiach i oknach oraz sprawdza duplikaty."
+    "pl": "Automatycznie numeruje P01, J01… w nieoznaczonych drzwiach i oknach oraz sprawdza duplikaty.",
+    "lo": "ໃສ່ເລກໝາຍ P01, J01… ໂດຍອັດຕະໂນມັດໃຫ້ປະຕູ ແລະ ປ່ອງຢ້ຽມທີ່ຍັງບໍ່ມີເລກໝາຍ ພ້ອມກວດສອບເລກຊ້ຳ."
   },
   {
     "pt": "Ativa a etiqueta na categoria de ambiente para clicar no ambiente e rotulá-lo.",
@@ -1029,7 +1157,8 @@
     "de": "Aktiviert die Beschriftung für Räume, um einen Raum per Klick zu beschriften.",
     "fr": "Active l'étiquette pour la catégorie pièce afin de cliquer sur une pièce et l'étiqueter.",
     "it": "Attiva l'etichetta nella categoria locale per fare clic sul locale ed etichettarlo.",
-    "pl": "Włącza etykietę pomieszczenia, aby kliknąć pomieszczenie i je opisać."
+    "pl": "Włącza etykietę pomieszczenia, aby kliknąć pomieszczenie i je opisać.",
+    "lo": "ເປີດໃຊ້ປ້າຍຊື່ໃນໝວດໝູ່ຫ້ອງ ເພື່ອຄລິກໃສ່ຫ້ອງ ແລະ ຕິດປ້າຍຊື່."
   },
   {
     "pt": "Círculo",
@@ -1037,7 +1166,8 @@
     "de": "Kreis",
     "fr": "Cercle",
     "it": "Cerchio",
-    "pl": "Okrąg"
+    "pl": "Okrąg",
+    "lo": "ວົງມົນ"
   },
   {
     "pt": "Arco (centro)",
@@ -1045,7 +1175,8 @@
     "de": "Bogen (Mittelpunkt)",
     "fr": "Arc (centre)",
     "it": "Arco (centro)",
-    "pl": "Łuk (środek)"
+    "pl": "Łuk (środek)",
+    "lo": "ເສັ້ນໂຄ້ງ (ຈຸດໃຈກາງ)"
   },
   {
     "pt": "Polígono",
@@ -1053,7 +1184,8 @@
     "de": "Vieleck",
     "fr": "Polygone",
     "it": "Poligono",
-    "pl": "Wielokąt"
+    "pl": "Wielokąt",
+    "lo": "ຮູບຫຼາຍແຈ"
   },
   {
     "pt": "Massa",
@@ -1061,7 +1193,8 @@
     "de": "Masse",
     "fr": "Masse",
     "it": "Massa",
-    "pl": "Bryła"
+    "pl": "Bryła",
+    "lo": "ມວນສານ"
   },
   {
     "pt": "Extrusão",
@@ -1069,7 +1202,8 @@
     "de": "Extrusion",
     "fr": "Extrusion",
     "it": "Estrusione",
-    "pl": "Wyciągnięcie"
+    "pl": "Wyciągnięcie",
+    "lo": "ການຍືດຂະໜາດ (Extrusion)"
   },
   {
     "pt": "Mistura",
@@ -1077,7 +1211,8 @@
     "de": "Überblendung",
     "fr": "Fusion",
     "it": "Fusione",
-    "pl": "Mieszanie"
+    "pl": "Mieszanie",
+    "lo": "ການປະສົມຮູບຊົງ (Blend)"
   },
   {
     "pt": "Loft",
@@ -1085,7 +1220,8 @@
     "de": "Loft",
     "fr": "Loft",
     "it": "Loft",
-    "pl": "Loft"
+    "pl": "Loft",
+    "lo": "ສ້າງຜິວຕໍ່ເນື່ອງ (Loft)"
   },
   {
     "pt": "Bulbo",
@@ -1093,7 +1229,8 @@
     "de": "Zwiebel",
     "fr": "Bulbe",
     "it": "Bulbo",
-    "pl": "Bulwa"
+    "pl": "Bulwa",
+    "lo": "ຊົງໂປ່ງ (Bulb)"
   },
   {
     "pt": "Massas por pavimento",
@@ -1101,7 +1238,8 @@
     "de": "Massen je Geschoss",
     "fr": "Masses par étage",
     "it": "Masse per piano",
-    "pl": "Bryły według kondygnacji"
+    "pl": "Bryły według kondygnacji",
+    "lo": "ມວນສານຕາມຊັ້ນ"
   },
   {
     "pt": "Pisos da massa",
@@ -1109,7 +1247,8 @@
     "de": "Massenböden",
     "fr": "Planchers de la masse",
     "it": "Solai della massa",
-    "pl": "Stropy z bryły"
+    "pl": "Stropy z bryły",
+    "lo": "ພື້ນຈາກມວນສານ"
   },
   {
     "pt": "Paredes da massa",
@@ -1117,7 +1256,8 @@
     "de": "Wände aus Masse",
     "fr": "Murs de la masse",
     "it": "Pareti della massa",
-    "pl": "Ściany z bryły"
+    "pl": "Ściany z bryły",
+    "lo": "ຝາຜະໜັງຈາກມວນສານ"
   },
   {
     "pt": "Selecione uma massa.",
@@ -1125,7 +1265,8 @@
     "de": "Masse auswählen.",
     "fr": "Sélectionnez une masse.",
     "it": "Seleziona una massa.",
-    "pl": "Wybierz bryłę."
+    "pl": "Wybierz bryłę.",
+    "lo": "ເລືອກມວນສານ."
   },
   {
     "pt": "Gerenciar suplementos",
@@ -1133,15 +1274,17 @@
     "de": "Add-ins verwalten",
     "fr": "Gérer les compléments",
     "it": "Gestisci i componenti aggiuntivi",
-    "pl": "Zarządzaj dodatkami"
+    "pl": "Zarządzaj dodatkami",
+    "lo": "ຈັດການສ່ວນເສີມ"
   },
   {
     "pt": "Instala suplementos (.hestiapkg ou pasta), revisa as permissões e os ativa ou desativa.",
-    "es": "Instala complementos (.hestiapkg o carpeta), revisa los permisos y los activa o desactiva.",
+    "es": "Instala complementos (.hestiapkg o carpeta), revisa los permisos y los activa ou desactiva.",
     "de": "Installiert Add-ins (.hestiapkg oder Ordner), prüft die Berechtigungen und aktiviert oder deaktiviert sie.",
     "fr": "Installe des compléments (.hestiapkg ou dossier), examine les autorisations et les active ou désactive.",
     "it": "Installa componenti aggiuntivi (.hestiapkg o cartella), esamina le autorizzazioni e li attiva o disattiva.",
-    "pl": "Instaluje dodatki (.hestiapkg lub folder), przegląda uprawnienia oraz włącza lub wyłącza dodatki."
+    "pl": "Instaluje dodatki (.hestiapkg lub folder), przegląda uprawnienia oraz włącza lub wyłącza dodatki.",
+    "lo": "ຕິດຕັ້ງສ່ວນເສີມ (.hestiapkg ຫຼື ໂຟນເດີ), ກວດສອບສິດການເຂົ້າເຖິງ ແລະ ເປີດ ຫຼື ປິດການໃຊ້ງານ."
   },
   {
     "pt": "Lista todos os suplementos: instala, atualiza, ajusta permissões, mostra o registro e os dados. Atalho: Alt+Shift+P.",
@@ -1149,7 +1292,8 @@
     "de": "Listet alle Add-ins auf: installieren, aktualisieren, Berechtigungen anpassen, Protokoll und Daten anzeigen. Kurzbefehl: Alt+Shift+P.",
     "fr": "Liste tous les compléments : installer, mettre à jour, ajuster les autorisations, afficher le journal et les données. Raccourci : Alt+Maj+P.",
     "it": "Elenca tutti i componenti aggiuntivi: installa, aggiorna, regola le autorizzazioni, mostra il registro e i dati. Scorciatoia: Alt+Maiusc+P.",
-    "pl": "Wyświetla wszystkie dodatki: instalacja, aktualizacja, uprawnienia, podgląd dziennika i danych. Skrót: Alt+Shift+P."
+    "pl": "Wyświetla wszystkie dodatki: instalacja, aktualizacja, uprawnienia, podgląd dziennika i danych. Skrót: Alt+Shift+P.",
+    "lo": "ສະແດງສ່ວນເສີມທັງໝົດ: ຕິດຕັ້ງ, ອັບເດດ, ປັບສິດ, ເບິ່ງບັນທຶກ ແລະ ຂໍ້ມູນ. ຄີລັດ: Alt+Shift+P."
   },
   {
     "pt": "Inclinar",
@@ -1157,7 +1301,8 @@
     "de": "Neigen",
     "fr": "Incliner",
     "it": "Inclina",
-    "pl": "Pochyl"
+    "pl": "Pochyl",
+    "lo": "ອຽງ"
   },
   {
     "pt": "Selecione paredes primeiro.",
@@ -1165,7 +1310,8 @@
     "de": "Wände zuerst auswählen.",
     "fr": "Sélectionnez d’abord des murs.",
     "it": "Seleziona prima dei muri.",
-    "pl": "Najpierw zaznacz ściany."
+    "pl": "Najpierw zaznacz ściany.",
+    "lo": "ເລືອກຝາຜະໜັງກ່ອນ."
   },
   {
     "pt": "Inclina as paredes selecionadas pelo ângulo digitado (positivo: topo à esquerda de a→b).",
@@ -1173,7 +1319,8 @@
     "de": "Neigt die gewählten Wände um den eingegebenen Winkel (positiv: Oberkante links von a→b).",
     "fr": "Incline les murs sélectionnés de l’angle saisi (positif : haut à gauche de a→b).",
     "it": "Inclina i muri selezionati dell’angolo indicato (positivo: sommità a sinistra di a→b).",
-    "pl": "Pochyla zaznaczone ściany o podany kąt (dodatni: góra po lewej stronie a→b)."
+    "pl": "Pochyla zaznaczone ściany o podany kąt (dodatni: góra po lewej stronie a→b).",
+    "lo": "ອຽງຝາຜະໜັງທີ່ເລືອກຕາມມຸມທີ່ປ້ອນ (ຄ່າບວກ: ດ້ານເທິງອຽງໄປທາງຊ້າຍຂອງ a→b)."
   },
   {
     "pt": "Acompanhar inclinação",
@@ -1181,7 +1328,8 @@
     "de": "Neigung folgen",
     "fr": "Suivre l'inclinaison",
     "it": "Segui inclinazione",
-    "pl": "Podążaj za nachyleniem"
+    "pl": "Podążaj za nachyleniem",
+    "lo": "ອຽງຕາມແນວດຽວກັນ"
   },
   {
     "pt": "Cunha",
@@ -1189,7 +1337,8 @@
     "de": "Keil",
     "fr": "Coin",
     "it": "Cuneo",
-    "pl": "Klin"
+    "pl": "Klin",
+    "lo": "ລີ່ມ (Wedge)"
   },
   {
     "pt": "Aplica a inclinação da primeira parede selecionada a toda a cadeia de paredes contínuas (sinal por sentido a→b), num só desfazer.",
@@ -1197,7 +1346,8 @@
     "de": "Überträgt die Neigung der ersten gewählten Wand auf die ganze Kette durchgehender Wände (Vorzeichen je Richtung a→b), in einem Rückgängig-Schritt.",
     "fr": "Applique l'inclinaison du premier mur sélectionné à toute la chaîne de murs continus (signe selon le sens a→b), en une seule annulation.",
     "it": "Applica l'inclinazione della prima parete selezionata a tutta la catena di pareti continue (segno secondo il verso a→b), in un solo annullamento.",
-    "pl": "Stosuje nachylenie pierwszej zaznaczonej ściany do całego łańcucha ścian ciągłych (znak zależny od kierunku a→b), w jednym cofnięciu."
+    "pl": "Stosuje nachylenie pierwszej zaznaczonej ściany do całego łańcucha ścian ciągłych (znak zależny od kierunku a→b), w jednym cofnięciu.",
+    "lo": "ນຳໃຊ້ຄວາມອຽງຂອງຝາຜະໜັງທຳອິດທີ່ເລືອກໄປຍັງແນວຝາຕໍ່ເນື່ອງທັງໝົດ (ເຄື່ອງໝາຍຕາມທິດທາງ a→b), ໃນຂັ້ນຕອນ Undo ດຽວ."
   },
   {
     "pt": "Fecha com um prisma o degrau entre paredes contínuas de inclinações diferentes (alterna com o degrau aberto).",
@@ -1205,7 +1355,8 @@
     "de": "Schließt die Stufe zwischen durchgehenden Wänden verschiedener Neigung mit einem Prisma (wechselt mit der offenen Stufe).",
     "fr": "Ferme par un prisme la marche entre murs continus d'inclinaisons différentes (alterne avec la marche ouverte).",
     "it": "Chiude con un prisma il gradino tra pareti continue di inclinazioni diverse (alterna con il gradino aperto).",
-    "pl": "Zamyka graniastosłupem uskok między ścianami ciągłymi o różnych nachyleniach (przełącza z otwartym uskokiem)."
+    "pl": "Zamyka graniastosłupem uskok między ścianami ciągłymi o różnych nachyleniach (przełącza z otwartym uskokiem).",
+    "lo": "ປິດຊ່ອງຕ່າງລະດັບລະຫວ່າງຝາຕໍ່ເນື່ອງທີ່ມີຄວາມອຽງຕ່າງກັນດ້ວຍຊົງປຣິຊຶມ (ສະຫຼັບກັບແບບເປີດ)."
   },
   {
     "pt": "Agrupar",
@@ -1213,7 +1364,8 @@
     "de": "Gruppieren",
     "fr": "Grouper",
     "it": "Raggruppa",
-    "pl": "Grupuj"
+    "pl": "Grupuj",
+    "lo": "ຈັດກຸ່ມ"
   },
   {
     "pt": "Cria um conjunto com os componentes selecionados: eles passam a ser selecionados, movidos e copiados juntos.",
@@ -1221,7 +1373,8 @@
     "de": "Erstellt einen Satz aus den ausgewählten Bauteilen: Sie werden gemeinsam ausgewählt, verschoben und kopiert.",
     "fr": "Crée un ensemble avec les composants sélectionnés : ils sont sélectionnés, déplacés et copiés ensemble.",
     "it": "Crea un insieme con i componenti selezionati: vengono selezionati, spostati e copiati insieme.",
-    "pl": "Tworzy zestaw z zaznaczonych komponentów: są zaznaczane, przesuwane i kopiowane razem."
+    "pl": "Tworzy zestaw z zaznaczonych komponentów: są zaznaczane, przesuwane i kopiowane razem.",
+    "lo": "ສ້າງຊຸດຈາກອົງປະກອບທີ່ເລືອກ: ພວກມັນຈະຖືກເລືອກ, ຍ້າຍ ແລະ ຄັດລອກໄປພ້ອມກັນ."
   },
   {
     "pt": "Selecione componentes para agrupar.",
@@ -1229,7 +1382,8 @@
     "de": "Wählen Sie Bauteile zum Gruppieren aus.",
     "fr": "Sélectionnez des composants à grouper.",
     "it": "Seleziona componenti da raggruppare.",
-    "pl": "Zaznacz komponenty do zgrupowania."
+    "pl": "Zaznacz komponenty do zgrupowania.",
+    "lo": "ເລືອກອົງປະກອບເພື່ອຈັດກຸ່ມ."
   },
   {
     "pt": "Desagrupar",
@@ -1237,7 +1391,8 @@
     "de": "Gruppierung aufheben",
     "fr": "Dégrouper",
     "it": "Separa gruppo",
-    "pl": "Rozgrupuj"
+    "pl": "Rozgrupuj",
+    "lo": "ແຍກກຸ່ມ"
   },
   {
     "pt": "Desfaz o conjunto dos componentes selecionados; eles continuam no projeto, soltos.",
@@ -1245,7 +1400,8 @@
     "de": "Hebt den Satz der ausgewählten Bauteile auf; sie bleiben lose im Projekt.",
     "fr": "Défait l'ensemble des composants sélectionnés ; ils restent dans le projet, libres.",
     "it": "Scioglie l'insieme dei componenti selezionati; restano nel progetto, separati.",
-    "pl": "Rozdziela zestaw zaznaczonych komponentów; pozostają w projekcie, luźno."
+    "pl": "Rozdziela zestaw zaznaczonych komponentów; pozostają w projekcie, luźno.",
+    "lo": "ຍົກເລີກຊຸດຂອງອົງປະກອບທີ່ເລືອກ; ພວກມັນຈະຍັງຢູ່ໃນໂປຣເຈັກແບບແຍກອິດສະຫຼະ."
   },
   {
     "pt": "Selecione componentes de um conjunto.",
@@ -1253,7 +1409,8 @@
     "de": "Wählen Sie Bauteile in einem Satz aus.",
     "fr": "Sélectionnez des composants d'un ensemble.",
     "it": "Seleziona componenti di un insieme.",
-    "pl": "Zaznacz komponenty z zestawu."
+    "pl": "Zaznacz komponenty z zestawu.",
+    "lo": "ເລືອກອົງປະກອບຈາກຊຸດ."
   },
   {
     "pt": "Editor de famílias",
@@ -1261,7 +1418,8 @@
     "de": "Familieneditor",
     "fr": "Éditeur de familles",
     "it": "Editor di famiglie",
-    "pl": "Edytor rodzin"
+    "pl": "Edytor rodzin",
+    "lo": "ໂຕແກ້ໄຂແຟມິລີ (Family Editor)"
   },
   {
     "pt": "Experimental: cria e edita móveis paramétricos (Meus modelos).",
@@ -1269,7 +1427,8 @@
     "de": "Experimentell: erstellt und bearbeitet parametrische Möbel (Meine Modelle).",
     "fr": "Expérimental : crée et modifie des meubles paramétriques (Mes modèles).",
     "it": "Sperimentale: crea e modifica mobili parametrici (I miei modelli).",
-    "pl": "Eksperymentalne: tworzy i edytuje meble parametryczne (Moje modele)."
+    "pl": "Eksperymentalne: tworzy i edytuje meble parametryczne (Moje modele).",
+    "lo": "ທົດລອງ: ສ້າງ ແລະ ແກ້ໄຂເຟີນິເຈີແບບປັບຄ່າໄດ້ (ແບບຂອງຂ້ອຍ)."
   },
   {
     "pt": "Biblioteca",
@@ -1277,7 +1436,8 @@
     "de": "Bibliothek",
     "fr": "Bibliothèque",
     "it": "Libreria",
-    "pl": "Biblioteka"
+    "pl": "Biblioteka",
+    "lo": "ຄັງອົງປະກອບ"
   },
   {
     "pt": "Paleta de móveis padrão: clique ou arraste para posicionar no 3D ou na planta.",
@@ -1285,7 +1445,8 @@
     "de": "Standard-Möbelpalette: klicken oder ziehen, um im 3D oder im Grundriss zu platzieren.",
     "fr": "Palette de meubles standard : cliquez ou glissez pour placer en 3D ou sur le plan.",
     "it": "Tavolozza di mobili standard: clic o trascina per posizionare in 3D o in pianta.",
-    "pl": "Standardowa paleta mebli: kliknij lub przeciągnij, aby umieścić w 3D lub na planie."
+    "pl": "Standardowa paleta mebli: kliknij lub przeciągnij, aby umieścić w 3D lub na planie.",
+    "lo": "ແຖບເຟີນິເຈີມາດຕະຖານ: ຄລິກ ຫຼື ລາກເພື່ອວາງໃນ 3D ຫຼື ແຜນຜັງ."
   },
   {
     "pt": "Orçamento do projeto",
@@ -1293,15 +1454,17 @@
     "de": "Projektbudget",
     "fr": "Budget du projet",
     "it": "Computo del progetto",
-    "pl": "Kosztorys projektu"
+    "pl": "Kosztorys projektu",
+    "lo": "ປະມານລາຄາໂປຣເຈັກ"
   },
   {
     "pt": "Soma peças, ferragens e custo de todos os componentes do projeto.",
-    "es": "Suma piezas, herrajes y costo de todos los componentes del proyecto.",
+    "es": "Suma piezas, herrajes y costo de todos os componentes del proyecto.",
     "de": "Summiert Teile, Beschläge und Kosten aller Bauteile des Projekts.",
     "fr": "Additionne pièces, quincaillerie et coût de tous les composants du projet.",
     "it": "Somma pezzi, ferramenta e costo di tutti i componenti del progetto.",
-    "pl": "Sumuje części, okucia i koszt wszystkich komponentów projektu."
+    "pl": "Sumuje części, okucia i koszt wszystkich komponentów projektu.",
+    "lo": "ລວມຊິ້ນສ່ວນ, ອຸປະກອນຍຶດ ແລະ ຄ່າໃຊ້ຈ່າຍຂອງອົງປະກອບທັງໝົດໃນໂປຣເຈັກ."
   },
   {
     "pt": "Montar fila",
@@ -1309,7 +1472,8 @@
     "de": "Reihe aufbauen",
     "fr": "Monter une rangée",
     "it": "Monta fila",
-    "pl": "Zbuduj szereg"
+    "pl": "Zbuduj szereg",
+    "lo": "ຈັດລຽງເປັນແຖວ"
   },
   {
     "pt": "Monta uma fila de módulos contra a face de uma parede reta selecionada.",
@@ -1317,7 +1481,8 @@
     "de": "Baut eine Reihe von Modulen an der Seite einer ausgewählten geraden Wand auf.",
     "fr": "Monte une rangée de modules contre la face d'un mur droit sélectionné.",
     "it": "Monta una fila di moduli contro la faccia di una parete dritta selezionata.",
-    "pl": "Buduje szereg modułów przy licu zaznaczonej prostej ściany."
+    "pl": "Buduje szereg modułów przy licu zaznaczonej prostej ściany.",
+    "lo": "ຈັດລຽງແຖວໂມດູນຕິດກັບໜ້າຝາຜະໜັງຊື່ທີ່ເລືອກໄວ້."
   },
   {
     "pt": "Orçamento",
@@ -1325,7 +1490,8 @@
     "de": "Budget",
     "fr": "Budget",
     "it": "Computo",
-    "pl": "Kosztorys"
+    "pl": "Kosztorys",
+    "lo": "ປະມານລາຄາ"
   },
   {
     "pt": "Fila",
@@ -1333,7 +1499,8 @@
     "de": "Reihe",
     "fr": "Rangée",
     "it": "Fila",
-    "pl": "Szereg"
+    "pl": "Szereg",
+    "lo": "ແຖວ"
   },
   {
     "pt": "Móveis",
@@ -1341,7 +1508,8 @@
     "de": "Möbel",
     "fr": "Meubles",
     "it": "Arredi",
-    "pl": "Meble"
+    "pl": "Meble",
+    "lo": "ເຟີນິເຈີ"
   },
   {
     "pt": "Importar móvel",
@@ -1349,7 +1517,8 @@
     "de": "Möbel importieren",
     "fr": "Importer un meuble",
     "it": "Importa arredo",
-    "pl": "Importuj mebel"
+    "pl": "Importuj mebel",
+    "lo": "ນຳເຂົ້າເຟີນິເຈີ"
   },
   {
     "pt": "Meus blocos",
@@ -1357,7 +1526,8 @@
     "de": "Meine Blöcke",
     "fr": "Mes blocs",
     "it": "I miei blocchi",
-    "pl": "Moje bloki"
+    "pl": "Moje bloki",
+    "lo": "ບລັອກຂອງຂ້ອຍ"
   },
   {
     "pt": "Traz um móvel 3D de um arquivo (.skp, .glb, .obj...) para o projeto.",
@@ -1365,15 +1535,17 @@
     "de": "Bringt ein 3D-Möbel aus einer Datei (.skp, .glb, .obj...) ins Projekt.",
     "fr": "Importe un meuble 3D depuis un fichier (.skp, .glb, .obj...) dans le projet.",
     "it": "Porta un arredo 3D da un file (.skp, .glb, .obj...) nel progetto.",
-    "pl": "Wprowadza mebel 3D z pliku (.skp, .glb, .obj...) do projektu."
+    "pl": "Wprowadza mebel 3D z pliku (.skp, .glb, .obj...) do projektu.",
+    "lo": "ນຳເຂົ້າເຟີນິເຈີ 3D ຈາກໄຟລ໌ (.skp, .glb, .obj...) ເຂົ້າສູ່ໂປຣເຈັກ."
   },
   {
     "pt": "Lista os blocos do projeto para colocar mais cópias.",
-    "es": "Lista los bloques del proyecto para colocar más copias.",
+    "es": "Lista los bloques del projeto para colocar más copias.",
     "de": "Listet die Blöcke des Projekts, um weitere Kopien zu platzieren.",
     "fr": "Liste les blocs du projet pour placer d’autres copies.",
     "it": "Elenca i blocchi del progetto per posizionare altre copie.",
-    "pl": "Wyświetla bloki projektu, aby umieścić kolejne kopie."
+    "pl": "Wyświetla bloki projektu, aby umieścić kolejne kopie.",
+    "lo": "ສະແດງລາຍຊື່ບລັອກໃນໂປຣເຈັກເພື່ອວາງສຳເນົາເພີ່ມເຕີມ."
   },
   {
     "pt": "Colocar móvel",
@@ -1381,7 +1553,8 @@
     "de": "Möbel platzieren",
     "fr": "Placer un meuble",
     "it": "Posiziona arredo",
-    "pl": "Umieść mebel"
+    "pl": "Umieść mebel",
+    "lo": "ວາງເຟີນິເຈີ"
   },
   {
     "pt": "Pintar face (3D)",
@@ -1389,7 +1562,8 @@
     "de": "Fläche streichen (3D)",
     "fr": "Peindre la face (3D)",
     "it": "Dipingi faccia (3D)",
-    "pl": "Maluj powierzchnię (3D)"
+    "pl": "Maluj powierzchnię (3D)",
+    "lo": "ທາສີໜ້າຜິວ (3D)"
   },
   {
     "pt": "Ativa a pintura de faces diretamente na vista 3D (Shift+clique abre o Estúdio 2D).",
@@ -1397,7 +1571,8 @@
     "de": "Aktiviert das direkte Streichen von Flächen in der 3D-Ansicht (Umschalt+Klick öffnet das 2D-Studio).",
     "fr": "Active la peinture de faces directement dans la vue 3D (Maj+clic ouvre le Studio 2D).",
     "it": "Attiva la pittura delle facce direttamente nella vista 3D (Maiusc+clic apre lo Studio 2D).",
-    "pl": "Włącza bezpośrednie malowanie powierzchni w widoku 3D (Shift+kliknięcie otwiera Studio 2D)."
+    "pl": "Włącza bezpośrednie malowanie powierzchni w widoku 3D (Shift+kliknięcie otwiera Studio 2D).",
+    "lo": "ເປີດການທາສີໜ້າຜິວໂດຍກົງໃນມຸມມອງ 3D (ກົດ Shift+ຄລິກ ເພື່ອເປີດສະຕູດິໂອ 2D)."
   },
   {
     "pt": "Estúdio da face (2D)",
@@ -1405,7 +1580,8 @@
     "de": "Flächenstudio (2D)",
     "fr": "Studio de face (2D)",
     "it": "Studio faccia (2D)",
-    "pl": "Studio powierzchni (2D)"
+    "pl": "Studio powierzchni (2D)",
+    "lo": "ສະຕູດິໂອໜ້າຜິວ (2D)"
   },
   {
     "pt": "Abre o editor 2D da face do elemento selecionado (regiões, sobreposições DXF e camadas).",
@@ -1413,7 +1589,8 @@
     "de": "Öffnet den 2D-Flächeneditor des ausgewählten Elements (Bereiche, DXF-Überlagerungen und Schichten).",
     "fr": "Ouvre l'éditeur 2D de la face de l'élément sélectionné (régions, calques DXF et couches).",
     "it": "Apre l'editor 2D della faccia dell'elemento selezionato (regioni, sovrapposizioni DXF e strati).",
-    "pl": "Otwiera edytor 2D powierzchni wybranego elementu (obszary, nakładki DXF i warstwy)."
+    "pl": "Otwiera edytor 2D powierzchni wybranego elementu (obszary, nakładki DXF i warstwy).",
+    "lo": "ເປີດໂຕແກ້ໄຂ 2D ສຳລັບໜ້າຜິວຂອງອົງປະກອບທີ່ເລືອກ (ຂອບເຂດ, ການຊ້ອນທັບ DXF ແລະ ຊັ້ນວັດສະດຸ)."
   },
   {
     "pt": "Selecione uma parede, piso ou laje.",
@@ -1421,7 +1598,8 @@
     "de": "Wählen Sie eine Wand, einen Boden oder eine Decke aus.",
     "fr": "Sélectionnez un mur, un sol ou une dalle.",
     "it": "Selezionare una parete, un pavimento o un solaio.",
-    "pl": "Wybierz ścianę, podłogę lub strop."
+    "pl": "Wybierz ścianę, podłogę lub strop.",
+    "lo": "ເລືອກຝາຜະໜັງ, ພື້ນ ຫຼື ແຜ່ນພື້ນ."
   },
   {
     "pt": "Ativa a escolha de face no 3D para abrir o Estúdio da Face (2D).",
@@ -1429,7 +1607,8 @@
     "de": "Aktiviert die Flächenauswahl in 3D, um das Flächenstudio (2D) zu öffnen.",
     "fr": "Active la sélection de face en 3D pour ouvrir le Studio de face (2D).",
     "it": "Attiva la selezione della faccia in 3D per aprire lo Studio faccia (2D).",
-    "pl": "Włącza wybór powierzchni w 3D, aby otworzyć Studio powierzchni (2D)."
+    "pl": "Włącza wybór powierzchni w 3D, aby otworzyć Studio powierzchni (2D).",
+    "lo": "ເປີດການເລືອກໜ້າຜິວໃນ 3D ເພື່ອເປີດສະຕູດິໂອໜ້າຜິວ (2D)."
   },
   {
     "pt": "Modificar | Estúdio da Face",
@@ -1437,7 +1616,8 @@
     "de": "Ändern | Flächenstudio",
     "fr": "Modifier | Studio de face",
     "it": "Modifica | Studio faccia",
-    "pl": "Modyfikuj | Studio powierzchni"
+    "pl": "Modyfikuj | Studio powierzchni",
+    "lo": "ແກ້ໄຂ | ສະຕູດິໂອໜ້າຜິວ"
   },
   {
     "pt": "Compartilhar link",
@@ -1445,7 +1625,8 @@
     "de": "Link teilen",
     "fr": "Partager le lien",
     "it": "Condividi link",
-    "pl": "Udostępnij link"
+    "pl": "Udostępnij link",
+    "lo": "ແຊຣ໌ລິ້ງ"
   },
   {
     "pt": "Entrar na sessão",
@@ -1453,7 +1634,8 @@
     "de": "Sitzung beitreten",
     "fr": "Rejoindre la session",
     "it": "Partecipa alla sessione",
-    "pl": "Dołącz do sesji"
+    "pl": "Dołącz do sesji",
+    "lo": "ເຂົ້າຮ່ວມເຊສຊັນ"
   },
   {
     "pt": "Sincronizar",
@@ -1461,7 +1643,8 @@
     "de": "Synchronisieren",
     "fr": "Synchroniser",
     "it": "Sincronizza",
-    "pl": "Synchronizuj"
+    "pl": "Synchronizuj",
+    "lo": "ຊິງຄ໌ຂໍ້ມູນ"
   },
   {
     "pt": "Histórico da sessão",
@@ -1469,7 +1652,8 @@
     "de": "Sitzungsverlauf",
     "fr": "Historique de la session",
     "it": "Cronologia della sessione",
-    "pl": "Historia sesji"
+    "pl": "Historia sesji",
+    "lo": "ປະຫວັດເຊສຊັນ"
   },
   {
     "pt": "Abre o painel de colaboração em tempo real para hospedar ou gerenciar a sessão.",
@@ -1477,15 +1661,17 @@
     "de": "Öffnet das Echtzeit-Zusammenarbeitsfenster zum Hosten oder Verwalten der Sitzung.",
     "fr": "Ouvre le panneau de collaboration en temps réel pour héberger ou gérer la session.",
     "it": "Apre il pannello di collaborazione in tempo reale per ospitare o gestire la sessione.",
-    "pl": "Otwiera panel współpracy w czasie rzeczywistym do hostowania lub zarządzania sesją."
+    "pl": "Otwiera panel współpracy w czasie rzeczywistym do hostowania lub zarządzania sesją.",
+    "lo": "ເປີດແຜງການຮ່ວມມືແບບສົດ (Real-time) ເພື່ອເປັນເຈົ້າພາບ ຫຼື ຈັດການເຊສຊັນ."
   },
   {
     "pt": "Gera e copia links de acesso para compartilhar o projeto com leitura ou edição.",
-    "es": "Genera y copia enlaces de acceso para compartir el proyecto con lectura o edición.",
+    "es": "Genera y copia enlaces de acceso para compartir el projeto com lectura o edición.",
     "de": "Erstellt und kopiert Zugriffslinks zum Teilen des Projekts mit Lese- oder Bearbeitungsrechten.",
     "fr": "Génère et copie des liens d’accès pour partager le projet en lecture ou en édition.",
     "it": "Genera e copia link di accesso per condividere il progetto in lettura o modifica.",
-    "pl": "Generuje i kopiuje linki dostępu do udostępniania projektu z prawem odczytu lub edycji."
+    "pl": "Generuje i kopiuje linki dostępu do udostępniania projektu z prawem odczytu lub edycji.",
+    "lo": "ສ້າງ ແລະ ຄັດລອກລິ້ງເຂົ້າເຖິງເພື່ອແຊຣ໌ໂປຣເຈັກແບບອ່ານຢ່າງດຽວ ຫຼື ແກ້ໄຂໄດ້."
   },
   {
     "pt": "Conecta-se a um projeto compartilhado usando um link de convite ou código.",
@@ -1493,7 +1679,8 @@
     "de": "Verbindet sich über einen Einladungslink oder Code mit einem geteilten Projekt.",
     "fr": "Se connecte à un projet partagé à l’aide d’un lien d’invitation ou d’un code.",
     "it": "Si connette a un progetto condiviso tramite un link di invito o un codice.",
-    "pl": "Łączy się z udostępnionym projektem za pomocą linku zaproszenia lub kodu."
+    "pl": "Łączy się z udostępnionym projektem za pomocą linku zaproszenia lub kodu.",
+    "lo": "ເຊື່ອມຕໍ່ຫາໂປຣເຈັກທີ່ແຊຣ໌ໄວ້ໂດຍໃຊ້ລິ້ງເຊີນ ຫຼື ລະຫັດ."
   },
   {
     "pt": "Solicita sincronização imediata com a sessão colaborativa ou abre a configuração.",
@@ -1501,7 +1688,8 @@
     "de": "Fordert eine sofortige Synchronisierung mit der Sitzung an oder öffnet die Einrichtung.",
     "fr": "Demande une synchronisation immédiate avec la session collaborative ou ouvre la configuration.",
     "it": "Richiede la sincronizzazione immediata con la sessione collaborativa o apre la configurazione.",
-    "pl": "Żąda natychmiastowej synchronizacji z sesją współpracy lub otwiera konfigurację."
+    "pl": "Żąda natychmiastowej synchronizacji z sesją współpracy lub otwiera konfigurację.",
+    "lo": "ຮ້ອງຂໍການຊິງຄ໌ທັນທີກັບເຊສຊັນຮ່ວມມື ຫຼື ເປີດການຕັ້ງຄ່າ."
   },
   {
     "pt": "Mostra o registro de alterações e participantes da sessão colaborativa.",
@@ -1509,15 +1697,17 @@
     "de": "Zeigt das Änderungsprotokoll und die Teilnehmer der gemeinsamen Sitzung an.",
     "fr": "Affiche le journal des modifications et les participants de la session collaborative.",
     "it": "Mostra il registro delle modifiche e i partecipanti della sessione collaborativa.",
-    "pl": "Wyświetla dziennik zmian i uczestników sesji współpracy."
+    "pl": "Wyświetla dziennik zmian i uczestników sesji współpracy.",
+    "lo": "ສະແດງບັນທຶກການປ່ຽນແປງ ແລະ ຜູ້ເຂົ້າຮ່ວມໃນເຊສຊັນຮ່ວມມື."
   },
   {
     "pt": "Exibe os elementos reservados e bloqueios ativos na colaboração.",
-    "es": "Muestra los elementos reservados y bloqueos activos en la colaboración.",
+    "es": "Muestra los elementos reservados y bloqueos ativos en la colaboración.",
     "de": "Zeigt reservierte Elemente und aktive Sperren in der Zusammenarbeit an.",
     "fr": "Affiche les éléments réservés et les verrous actifs dans la collaboration.",
     "it": "Mostra gli elementi riservati e i blocchi attivi nella collaborazione.",
-    "pl": "Wyświetla zarezerwowane elementy i aktywne blokady współpracy."
+    "pl": "Wyświetla zarezerwowane elementy i aktywne blokady współpracy.",
+    "lo": "ສະແດງອົງປະກອບທີ່ຖືກຈອງ ແລະ ລັອກໄວ້ໃນການຮ່ວມມື."
   },
   {
     "pt": "Participantes",
@@ -1525,7 +1715,8 @@
     "de": "Teilnehmer",
     "fr": "Participants",
     "it": "Partecipanti",
-    "pl": "Uczestnicy"
+    "pl": "Uczestnicy",
+    "lo": "ຜູ້ເຂົ້າຮ່ວມ"
   },
   {
     "pt": "Exibe os participantes conectados e a fila de solicitações de entrada para aprovação.",
@@ -1533,7 +1724,8 @@
     "de": "Zeigt verbundene Teilnehmer und die Warteschlange der Beitrittsanfragen zur Genehmigung an.",
     "fr": "Affiche les participants connectés et la file des demandes d’accès à approuver.",
     "it": "Mostra i partecipanti connessi e la coda delle richieste di partecipazione da approvare.",
-    "pl": "Wyświetla połączonych uczestników oraz kolejkę próśb o dołączenie do zatwierdzenia."
+    "pl": "Wyświetla połączonych uczestników oraz kolejkę próśb o dołączenie do zatwierdzenia.",
+    "lo": "ສະແດງຜູ້ເຂົ້າຮ່ວມທີ່ເຊື່ອມຕໍ່ຢູ່ ແລະ ຄິວຄຳຂໍເຂົ້າຮ່ວມເພື່ອອະນຸມັດ."
   },
   {
     "pt": "Recurso experimental desativado em Experimentais.",
@@ -1541,7 +1733,8 @@
     "de": "Experimentelle Funktion unter Experimente deaktiviert.",
     "fr": "Fonctionnalité expérimentale désactivée dans Expérimentaux.",
     "it": "Funzionalità sperimentale disattivata in Sperimentali.",
-    "pl": "Funkcja eksperymentalna wyłączona w Eksperymentach."
+    "pl": "Funkcja eksperymentalna wyłączona w Eksperymentach.",
+    "lo": "ຄຸນສົມບັດທົດລອງຖືກປິດໄວ້ໃນເມນູທົດລອງ."
   },
   {
     "pt": "Render em tempo real chega na versão 0.2.9",
@@ -1549,6 +1742,7 @@
     "de": "Echtzeit-Rendering kommt in Version 0.2.9",
     "fr": "Le rendu en temps réel arrive dans la version 0.2.9",
     "it": "Il rendering in tempo reale arriva nella versione 0.2.9",
-    "pl": "Renderowanie w czasie rzeczywistym pojawi się w wersji 0.2.9"
+    "pl": "Renderowanie w czasie rzeczywistym pojawi się w wersji 0.2.9",
+    "lo": "ການ Render ແບບສົດຈະມາໃນເວີຊັນ 0.2.9"
   }
 ]

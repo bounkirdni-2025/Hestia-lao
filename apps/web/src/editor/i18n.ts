@@ -20,16 +20,17 @@ import { DE_ALL } from './i18n/langs/de/index.ts';
 import { FR_ALL } from './i18n/langs/fr/index.ts';
 import { IT_ALL } from './i18n/langs/it/index.ts';
 import { PL_ALL } from './i18n/langs/pl/index.ts';
+import { LO_ALL } from './i18n/langs/lo/index.ts';
 
 export type { Lang } from './i18n/tipos.ts';
 
 const LANG_KEY = 'hestia.lang';
 
 /** Idiomas válidos, na ordem exibida no seletor. */
-const VALID_LANGS: readonly Lang[] = ['pt', 'en', 'es', 'de', 'fr', 'it', 'pl'];
+const VALID_LANGS: readonly Lang[] = ['pt', 'en', 'es', 'de', 'fr', 'it', 'pl', 'lo'];
 
 /** Tag BCP-47 de cada idioma, usada em `Intl.*` e em `<html lang>`. */
-const BCP47: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', de: 'de-DE', fr: 'fr-FR', it: 'it-IT', pl: 'pl-PL' };
+const BCP47: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', de: 'de-DE', fr: 'fr-FR', it: 'it-IT', pl: 'pl-PL', lo: 'lo-LA' };
 
 interface I18nState {
   lang: Lang;
@@ -823,6 +824,7 @@ export const I18N = {
   fr: { ...FR_ALL, ...FR_PAINEIS, ...FR_MOVEIS, ...FR_FAMILIAS, ...FR_FACE_ESTUDIO, ...FR_COLABORAR, ...FR_KIT, ...FR_TABELAS, ...FR_BASE_CORE_1, ...FR_BASE_CORE_2, ...FR_BASE_CORE_3 },
   it: { ...IT_ALL, ...IT_PAINEIS, ...IT_MOVEIS, ...IT_FAMILIAS, ...IT_FACE_ESTUDIO, ...IT_COLABORAR, ...IT_KIT, ...IT_TABELAS, ...IT_BASE_CORE_1, ...IT_BASE_CORE_2, ...IT_BASE_CORE_3 },
   pl: { ...PL_ALL, ...PL_PAINEIS, ...PL_MOVEIS, ...PL_FAMILIAS, ...PL_FACE_ESTUDIO, ...PL_COLABORAR, ...PL_KIT, ...PL_TABELAS, ...PL_BASE_CORE_1, ...PL_BASE_CORE_2, ...PL_BASE_CORE_3 },
+  lo: { ...EN_ALL, ...LO_ALL },
 } as const;
 
 /** Dicionário derivado do PT: toda chave do dicionário é uma string. */

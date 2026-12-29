@@ -5,7 +5,8 @@
     "de": "Projekteinheiten für Länge, Fläche, Volumen, Winkel und Neigung.",
     "fr": "Unités du projet pour longueur, surface, volume, angle et pente.",
     "it": "Unità del progetto per lunghezza, area, volume, angolo e pendenza.",
-    "pl": "Jednostki projektu dla długości, powierzchni, objętości, kąta i nachylenia."
+    "pl": "Jednostki projektu dla długości, powierzchni, objętości, kąta i nachylenia.",
+    "lo": "ຫົວໜ່ວຍຄວາມຍາວ, ເນື້ອທີ່, ບໍລິມາດ, ມຸມ ແລະ ຄວາມຊັນຂອງໂປຣເຈັກ."
   },
   {
     "pt": "Atalhos de teclado…",
@@ -13,7 +14,8 @@
     "de": "Tastenkürzel…",
     "fr": "Raccourcis clavier…",
     "it": "Scorciatoie da tastiera…",
-    "pl": "Skróty klawiaturowe…"
+    "pl": "Skróty klawiaturowe…",
+    "lo": "ຄີລັດແປ້ນພິມ…"
   },
   {
     "pt": "Lista de atalhos",
@@ -21,7 +23,8 @@
     "de": "Tastenkürzelliste",
     "fr": "Liste des raccourcis",
     "it": "Elenco scorciatoie",
-    "pl": "Lista skrótów"
+    "pl": "Lista skrótów",
+    "lo": "ລາຍການຄີລັດ"
   },
   {
     "pt": "Tabela de paredes",
@@ -29,7 +32,8 @@
     "de": "Wandliste",
     "fr": "Nomenclature des murs",
     "it": "Abaco dei muri",
-    "pl": "Zestawienie ścian"
+    "pl": "Zestawienie ścian",
+    "lo": "ຕາຕະລາງຝາຜະໜັງ"
   },
   {
     "pt": "Tabela de pisos",
@@ -37,7 +41,8 @@
     "de": "Bodenliste",
     "fr": "Nomenclature des sols",
     "it": "Abaco dei pavimenti",
-    "pl": "Zestawienie podłóg"
+    "pl": "Zestawienie podłóg",
+    "lo": "ຕາຕະລາງພື້ນ"
   },
   {
     "pt": "Tabela de lajes",
@@ -45,7 +50,8 @@
     "de": "Deckenliste",
     "fr": "Nomenclature des dalles",
     "it": "Abaco dei solai",
-    "pl": "Zestawienie stropów"
+    "pl": "Zestawienie stropów",
+    "lo": "ຕາຕະລາງແຜ່ນພື້ນ"
   },
   {
     "pt": "Tabela de forros",
@@ -53,7 +59,8 @@
     "de": "Unterdeckenliste",
     "fr": "Nomenclature des plafonds",
     "it": "Abaco dei controsoffitti",
-    "pl": "Zestawienie sufitów"
+    "pl": "Zestawienie sufitów",
+    "lo": "ຕາຕະລາງເພດານ"
   },
   {
     "pt": "Tabela de telhados",
@@ -61,7 +68,8 @@
     "de": "Dachliste",
     "fr": "Nomenclature des toits",
     "it": "Abaco dei tetti",
-    "pl": "Zestawienie dachów"
+    "pl": "Zestawienie dachów",
+    "lo": "ຕາຕະລາງຫຼັງຄາ"
   },
   {
     "pt": "Tabela de escadas",
@@ -69,7 +77,8 @@
     "de": "Treppenliste",
     "fr": "Nomenclature des escaliers",
     "it": "Abaco delle scale",
-    "pl": "Zestawienie schodów"
+    "pl": "Zestawienie schodów",
+    "lo": "ຕາຕະລາງຂັ້ນໄດ"
   },
   {
     "pt": "Tabela de rampas",
@@ -77,7 +86,8 @@
     "de": "Rampenliste",
     "fr": "Nomenclature des rampes",
     "it": "Abaco delle rampe",
-    "pl": "Zestawienie ramp"
+    "pl": "Zestawienie ramp",
+    "lo": "ຕາຕະລາງທາງລາດ"
   },
   {
     "pt": "Tabela de ambientes",
@@ -85,7 +95,8 @@
     "de": "Raumliste",
     "fr": "Nomenclature des pièces",
     "it": "Abaco dei locali",
-    "pl": "Zestawienie pomieszczeń"
+    "pl": "Zestawienie pomieszczeń",
+    "lo": "ຕາຕະລາງຫ້ອງ"
   },
   {
     "pt": "Tabela de portas e janelas",
@@ -93,7 +104,8 @@
     "de": "Tür- und Fensterliste",
     "fr": "Nomenclature des portes et fenêtres",
     "it": "Abaco di porte e finestre",
-    "pl": "Zestawienie drzwi i okien"
+    "pl": "Zestawienie drzwi i okien",
+    "lo": "ຕາຕະລາງປະຕູ ແລະ ປ່ອງຢ້ຽມ"
   },
   {
     "pt": "Editar croqui",
@@ -101,7 +113,8 @@
     "de": "Skizze bearbeiten",
     "fr": "Modifier l'esquisse",
     "it": "Modifica schizzo",
-    "pl": "Edytuj szkic"
+    "pl": "Edytuj szkic",
+    "lo": "ແກ້ໄຂແບບຮ່າງ"
   },
   {
     "pt": "Edita o croqui da escada selecionada.",
@@ -109,7 +122,8 @@
     "de": "Bearbeitet die Skizze der ausgewählten Treppe.",
     "fr": "Modifie l'esquisse de l'escalier sélectionné.",
     "it": "Modifica lo schizzo della scala selezionata.",
-    "pl": "Edytuje szkic wybranych schodów."
+    "pl": "Edytuje szkic wybranych schodów.",
+    "lo": "ແກ້ໄຂແບບຮ່າງຂອງຂັ້ນໄດທີ່ເລືອກໄວ້."
   },
   {
     "pt": "Selecione uma única escada.",
@@ -117,7 +131,8 @@
     "de": "Wählen Sie eine einzelne Treppe aus.",
     "fr": "Sélectionnez un seul escalier.",
     "it": "Seleziona una singola scala.",
-    "pl": "Wybierz pojedyncze schody."
+    "pl": "Wybierz pojedyncze schody.",
+    "lo": "ເລືອກຂັ້ນໄດພຽງອັນດຽວ."
   },
   {
     "pt": "Tipos de escada",
@@ -125,7 +140,8 @@
     "de": "Treppentypen",
     "fr": "Types d'escalier",
     "it": "Tipi di scala",
-    "pl": "Typy schodów"
+    "pl": "Typy schodów",
+    "lo": "ປະເພດຂັ້ນໄດ"
   },
   {
     "pt": "Selecione uma escada.",
@@ -133,7 +149,8 @@
     "de": "Wählen Sie eine Treppe aus.",
     "fr": "Sélectionnez un escalier.",
     "it": "Seleziona una scala.",
-    "pl": "Wybierz schody."
+    "pl": "Wybierz schody.",
+    "lo": "ເລືອກຂັ້ນໄດ."
   },
   {
     "pt": "Tipos de rampa",
@@ -141,7 +158,8 @@
     "de": "Rampentypen",
     "fr": "Types de rampe",
     "it": "Tipi di rampa",
-    "pl": "Typy ramp"
+    "pl": "Typy ramp",
+    "lo": "ປະເພດທາງລາດ"
   },
   {
     "pt": "Selecione uma rampa.",
@@ -149,7 +167,8 @@
     "de": "Wählen Sie eine Rampe aus.",
     "fr": "Sélectionnez une rampe.",
     "it": "Seleziona una rampa.",
-    "pl": "Wybierz rampę."
+    "pl": "Wybierz rampę.",
+    "lo": "ເລືອກທາງລາດ."
   },
   {
     "pt": "Desenhar",
@@ -157,7 +176,8 @@
     "de": "Zeichnen",
     "fr": "Dessiner",
     "it": "Disegna",
-    "pl": "Rysuj"
+    "pl": "Rysuj",
+    "lo": "ແຕ້ມ"
   },
   {
     "pt": "Linha",
@@ -165,7 +185,8 @@
     "de": "Linie",
     "fr": "Ligne",
     "it": "Linea",
-    "pl": "Linia"
+    "pl": "Linia",
+    "lo": "ເສັ້ນຊື່"
   },
   {
     "pt": "Arco (3 pontos)",
@@ -173,7 +194,8 @@
     "de": "Bogen (3 Punkte)",
     "fr": "Arc (3 points)",
     "it": "Arco (3 punti)",
-    "pl": "Łuk (3 punkty)"
+    "pl": "Łuk (3 punkty)",
+    "lo": "ເສັ້ນໂຄ້ງ (3 ຈຸດ)"
   },
   {
     "pt": "Retângulo",
@@ -181,7 +203,8 @@
     "de": "Rechteck",
     "fr": "Rectangle",
     "it": "Rettangolo",
-    "pl": "Prostokąt"
+    "pl": "Prostokąt",
+    "lo": "ສີ່ແຈສາກ"
   },
   {
     "pt": "Polígono inscrito",
@@ -189,7 +212,8 @@
     "de": "Einbeschriebenes Polygon",
     "fr": "Polygone inscrit",
     "it": "Poligono inscritto",
-    "pl": "Wielokąt wpisany"
+    "pl": "Wielokąt wpisany",
+    "lo": "ຮູບຫຼາຍແຈໃນວົງມົນ"
   },
   {
     "pt": "Polígono circunscrito",
@@ -197,7 +221,8 @@
     "de": "Umschriebenes Polygon",
     "fr": "Polygone circonscrit",
     "it": "Poligono circoscritto",
-    "pl": "Wielokąt opisany"
+    "pl": "Wielokąt opisany",
+    "lo": "ຮູບຫຼາຍແຈນອກວົງມົນ"
   },
   {
     "pt": "Círculo",
@@ -205,7 +230,8 @@
     "de": "Kreis",
     "fr": "Cercle",
     "it": "Cerchio",
-    "pl": "Okrąg"
+    "pl": "Okrąg",
+    "lo": "ວົງມົນ"
   },
   {
     "pt": "Elipse",
@@ -213,7 +239,8 @@
     "de": "Ellipse",
     "fr": "Ellipse",
     "it": "Ellisse",
-    "pl": "Elipsa"
+    "pl": "Elipsa",
+    "lo": "ວົງຣີ"
   },
   {
     "pt": "Spline",
@@ -221,7 +248,8 @@
     "de": "Spline",
     "fr": "Spline",
     "it": "Spline",
-    "pl": "Spline"
+    "pl": "Spline",
+    "lo": "ເສັ້ນໂຄ້ງ Spline"
   },
   {
     "pt": "Perímetro",
@@ -229,7 +257,8 @@
     "de": "Umfang",
     "fr": "Périmètre",
     "it": "Perimetro",
-    "pl": "Obwód"
+    "pl": "Obwód",
+    "lo": "ຂອບເຂດ"
   },
   {
     "pt": "Paredes",
@@ -237,7 +266,8 @@
     "de": "Wände",
     "fr": "Murs",
     "it": "Muri",
-    "pl": "Ściany"
+    "pl": "Ściany",
+    "lo": "ຝາຜະໜັງ"
   },
   {
     "pt": "Modificar parede",
@@ -245,7 +275,8 @@
     "de": "Wand bearbeiten",
     "fr": "Modifier le mur",
     "it": "Modifica muro",
-    "pl": "Modyfikuj ścianę"
+    "pl": "Modyfikuj ścianę",
+    "lo": "ແກ້ໄຂຝາຜະໜັງ"
   },
   {
     "pt": "Editar perfil",
@@ -253,7 +284,8 @@
     "de": "Profil bearbeiten",
     "fr": "Modifier le profil",
     "it": "Modifica profilo",
-    "pl": "Edytuj profil"
+    "pl": "Edytuj profil",
+    "lo": "ແກ້ໄຂໂຄງຮ່າງ (Profile)"
   },
   {
     "pt": "Portas",
@@ -261,7 +293,8 @@
     "de": "Türen",
     "fr": "Portes",
     "it": "Porte",
-    "pl": "Drzwi"
+    "pl": "Drzwi",
+    "lo": "ປະຕູ"
   },
   {
     "pt": "Hospedeiro",
@@ -269,7 +302,8 @@
     "de": "Wirt",
     "fr": "Hôte",
     "it": "Ospite",
-    "pl": "Gospodarz"
+    "pl": "Gospodarz",
+    "lo": "ໂຕຮອງຮັບ (Host)"
   },
   {
     "pt": "Janelas",
@@ -277,7 +311,8 @@
     "de": "Fenster",
     "fr": "Fenêtres",
     "it": "Finestre",
-    "pl": "Okna"
+    "pl": "Okna",
+    "lo": "ປ່ອງຢ້ຽມ"
   },
   {
     "pt": "Pisos",
@@ -285,7 +320,8 @@
     "de": "Böden",
     "fr": "Sols",
     "it": "Pavimenti",
-    "pl": "Podłogi"
+    "pl": "Podłogi",
+    "lo": "ພື້ນ"
   },
   {
     "pt": "Lajes",
@@ -293,7 +329,8 @@
     "de": "Decken",
     "fr": "Dalles",
     "it": "Solai",
-    "pl": "Stropy"
+    "pl": "Stropy",
+    "lo": "ແຜ່ນພື້ນ"
   },
   {
     "pt": "Editar forma",
@@ -301,7 +338,8 @@
     "de": "Form bearbeiten",
     "fr": "Modifier la forme",
     "it": "Modifica forma",
-    "pl": "Edytuj kształt"
+    "pl": "Edytuj kształt",
+    "lo": "ແກ້ໄຂຮູບຊົງ"
   },
   {
     "pt": "Forros",
@@ -309,7 +347,8 @@
     "de": "Unterdecken",
     "fr": "Plafonds",
     "it": "Controsoffitti",
-    "pl": "Sufity"
+    "pl": "Sufity",
+    "lo": "ເພດານ"
   },
   {
     "pt": "Telhados",
@@ -317,7 +356,8 @@
     "de": "Dächer",
     "fr": "Toits",
     "it": "Tetti",
-    "pl": "Dachy"
+    "pl": "Dachy",
+    "lo": "ຫຼັງຄາ"
   },
   {
     "pt": "Modificar telhado",
@@ -325,7 +365,8 @@
     "de": "Dach bearbeiten",
     "fr": "Modifier le toit",
     "it": "Modifica tetto",
-    "pl": "Modyfikuj dach"
+    "pl": "Modyfikuj dach",
+    "lo": "ແກ້ໄຂຫຼັງຄາ"
   },
   {
     "pt": "Escadas",
@@ -333,7 +374,8 @@
     "de": "Treppen",
     "fr": "Escaliers",
     "it": "Scale",
-    "pl": "Schody"
+    "pl": "Schody",
+    "lo": "ຂັ້ນໄດ"
   },
   {
     "pt": "Escada",
@@ -341,7 +383,8 @@
     "de": "Treppe",
     "fr": "Escalier",
     "it": "Scala",
-    "pl": "Schody"
+    "pl": "Schody",
+    "lo": "ຂັ້ນໄດ"
   },
   {
     "pt": "Rampas",
@@ -349,7 +392,8 @@
     "de": "Rampen",
     "fr": "Rampes",
     "it": "Rampe",
-    "pl": "Rampy"
+    "pl": "Rampy",
+    "lo": "ທາງລາດ"
   },
   {
     "pt": "Rampa",
@@ -357,7 +401,8 @@
     "de": "Rampe",
     "fr": "Rampe",
     "it": "Rampa",
-    "pl": "Rampa"
+    "pl": "Rampa",
+    "lo": "ທາງລາດ"
   },
   {
     "pt": "Ambientes",
@@ -365,7 +410,8 @@
     "de": "Räume",
     "fr": "Pièces",
     "it": "Locali",
-    "pl": "Pomieszczenia"
+    "pl": "Pomieszczenia",
+    "lo": "ຫ້ອງ"
   },
   {
     "pt": "Ambiente",
@@ -373,7 +419,8 @@
     "de": "Raum",
     "fr": "Pièce",
     "it": "Locale",
-    "pl": "Pomieszczenie"
+    "pl": "Pomieszczenie",
+    "lo": "ຫ້ອງ"
   },
   {
     "pt": "Modificar | Seleção múltipla",
@@ -381,7 +428,8 @@
     "de": "Ändern | Mehrfachauswahl",
     "fr": "Modifier | Sélection multiple",
     "it": "Modifica | Selezione multipla",
-    "pl": "Modyfikuj | Wybór wielokrotny"
+    "pl": "Modyfikuj | Wybór wielokrotny",
+    "lo": "ແກ້ໄຂ | ເລືອກຫຼາຍລາຍການ"
   },
   {
     "pt": "Modificar | Elementos",
@@ -389,7 +437,8 @@
     "de": "Ändern | Elemente",
     "fr": "Modifier | Éléments",
     "it": "Modifica | Elementi",
-    "pl": "Modyfikuj | Elementy"
+    "pl": "Modyfikuj | Elementy",
+    "lo": "ແກ້ໄຂ | ອົງປະກອບ"
   },
   {
     "pt": "Modificar | Colar alinhado",
@@ -397,7 +446,8 @@
     "de": "Ändern | Ausgerichtet einfügen",
     "fr": "Modifier | Coller aligné",
     "it": "Modifica | Incolla allineato",
-    "pl": "Modyfikuj | Wklej wyrównane"
+    "pl": "Modyfikuj | Wklej wyrównane",
+    "lo": "ແກ້ໄຂ | ວາງແບບຈັດແນວ"
   },
   {
     "pt": "Editar perímetro do telhado",
@@ -405,7 +455,8 @@
     "de": "Dachumriss bearbeiten",
     "fr": "Modifier le périmètre du toit",
     "it": "Modifica perimetro del tetto",
-    "pl": "Edytuj obwód dachu"
+    "pl": "Edytuj obwód dachu",
+    "lo": "ແກ້ໄຂຂອບເຂດຫຼັງຄາ"
   },
   {
     "pt": "Editar perímetro do piso",
@@ -413,7 +464,8 @@
     "de": "Bodenumriss bearbeiten",
     "fr": "Modifier le périmètre du sol",
     "it": "Modifica perimetro del pavimento",
-    "pl": "Edytuj obwód podłogi"
+    "pl": "Edytuj obwód podłogi",
+    "lo": "ແກ້ໄຂຂອບເຂດພື້ນ"
   },
   {
     "pt": "Editar perímetro da laje",
@@ -421,7 +473,8 @@
     "de": "Deckenumriss bearbeiten",
     "fr": "Modifier le périmètre de la dalle",
     "it": "Modifica perimetro del solaio",
-    "pl": "Edytuj obwód stropu"
+    "pl": "Edytuj obwód stropu",
+    "lo": "ແກ້ໄຂຂອບເຂດແຜ່ນພື້ນ"
   },
   {
     "pt": "Editar perímetro do forro",
@@ -429,7 +482,8 @@
     "de": "Unterdeckenumriss bearbeiten",
     "fr": "Modifier le périmètre du plafond",
     "it": "Modifica perimetro del controsoffitto",
-    "pl": "Edytuj obwód sufitu"
+    "pl": "Edytuj obwód sufitu",
+    "lo": "ແກ້ໄຂຂອບເຂດເພດານ"
   },
   {
     "pt": "Selecionar",
@@ -437,7 +491,8 @@
     "de": "Auswählen",
     "fr": "Sélectionner",
     "it": "Seleziona",
-    "pl": "Wybierz"
+    "pl": "Wybierz",
+    "lo": "ເລືອກ"
   },
   {
     "pt": "Modificar",
@@ -445,7 +500,8 @@
     "de": "Ändern",
     "fr": "Modifier",
     "it": "Modifica",
-    "pl": "Modyfikuj"
+    "pl": "Modyfikuj",
+    "lo": "ແກ້ໄຂ"
   },
   {
     "pt": "Escala",
@@ -453,7 +509,8 @@
     "de": "Maßstab",
     "fr": "Échelle",
     "it": "Scala",
-    "pl": "Skala"
+    "pl": "Skala",
+    "lo": "ມາດຕາສ່ວນ"
   },
   {
     "pt": "Fixar",
@@ -461,7 +518,8 @@
     "de": "Fixieren",
     "fr": "Épingler",
     "it": "Fissa",
-    "pl": "Przypnij"
+    "pl": "Przypnij",
+    "lo": "ປັກໝຸດ"
   },
   {
     "pt": "Desafixar",
@@ -469,7 +527,8 @@
     "de": "Fixierung aufheben",
     "fr": "Désépingler",
     "it": "Sblocca",
-    "pl": "Odepnij"
+    "pl": "Odepnij",
+    "lo": "ຖອນໝຸດ"
   },
   {
     "pt": "Medir",
@@ -477,7 +536,8 @@
     "de": "Messen",
     "fr": "Mesurer",
     "it": "Misura",
-    "pl": "Zmierz"
+    "pl": "Zmierz",
+    "lo": "ວັດແທກ"
   },
   {
     "pt": "Cota alinhada",
@@ -485,7 +545,8 @@
     "de": "Ausgerichtetes Maß",
     "fr": "Cote alignée",
     "it": "Quota allineata",
-    "pl": "Wymiar wyrównany"
+    "pl": "Wymiar wyrównany",
+    "lo": "ແທກໄລຍະຕາມແນວ"
   },
   {
     "pt": "Área de transferência",
@@ -493,7 +554,8 @@
     "de": "Zwischenablage",
     "fr": "Presse-papiers",
     "it": "Appunti",
-    "pl": "Schowek"
+    "pl": "Schowek",
+    "lo": "ຄລິບບອດ"
   },
   {
     "pt": "Corresp. tipo",
@@ -501,7 +563,8 @@
     "de": "Typ übernehmen",
     "fr": "Correspondance de type",
     "it": "Corrispondenza tipo",
-    "pl": "Dopasuj typ"
+    "pl": "Dopasuj typ",
+    "lo": "ຈັບຄູ່ປະເພດ"
   },
   {
     "pt": "Geometria",
@@ -509,7 +572,8 @@
     "de": "Geometrie",
     "fr": "Géométrie",
     "it": "Geometria",
-    "pl": "Geometria"
+    "pl": "Geometria",
+    "lo": "ເລຂາຄະນິດ"
   },
   {
     "pt": "Cortar",
@@ -517,7 +581,8 @@
     "de": "Ausklinken",
     "fr": "Échancrer",
     "it": "Intaccare",
-    "pl": "Podciąć"
+    "pl": "Podciąć",
+    "lo": "ຕັດ"
   },
   {
     "pt": "Cortar geometria",
@@ -525,7 +590,8 @@
     "de": "Geometrie schneiden",
     "fr": "Couper la géométrie",
     "it": "Taglia geometria",
-    "pl": "Przytnij geometrię"
+    "pl": "Przytnij geometrię",
+    "lo": "ຕັດເລຂາຄະນິດ"
   },
   {
     "pt": "Entalhar",
@@ -533,7 +599,8 @@
     "de": "Einkerben",
     "fr": "Entailler",
     "it": "Intagliare",
-    "pl": "Naciąć"
+    "pl": "Naciąć",
+    "lo": "ບາກຮ່ອງ"
   },
   {
     "pt": "Vista",
@@ -541,7 +608,8 @@
     "de": "Ansicht",
     "fr": "Vue",
     "it": "Vista",
-    "pl": "Widok"
+    "pl": "Widok",
+    "lo": "ມຸມມອງ"
   },
   {
     "pt": "Ocultar em vista",
@@ -549,7 +617,8 @@
     "de": "In Ansicht ausblenden",
     "fr": "Masquer dans la vue",
     "it": "Nascondi in vista",
-    "pl": "Ukryj w widoku"
+    "pl": "Ukryj w widoku",
+    "lo": "ເຊື່ອງໃນມຸມມອງ"
   },
   {
     "pt": "Substituir gráficos",
@@ -557,7 +626,8 @@
     "de": "Grafik überschreiben",
     "fr": "Remplacer les graphismes",
     "it": "Sostituisci grafica",
-    "pl": "Zastąp grafikę"
+    "pl": "Zastąp grafikę",
+    "lo": "ແທນທີ່ກຣາຟິກ"
   },
   {
     "pt": "Seleção e nível",
@@ -565,7 +635,8 @@
     "de": "Auswahl und Ebene",
     "fr": "Sélection et niveau",
     "it": "Selezione e livello",
-    "pl": "Wybór i poziom"
+    "pl": "Wybór i poziom",
+    "lo": "ການເລືອກ ແລະ ລະດັບຊັ້ນ"
   },
   {
     "pt": "Criar",
@@ -573,7 +644,8 @@
     "de": "Erstellen",
     "fr": "Créer",
     "it": "Crea",
-    "pl": "Utwórz"
+    "pl": "Utwórz",
+    "lo": "ສ້າງ"
   },
   {
     "pt": "Criar grupo",
@@ -581,13 +653,15 @@
     "de": "Gruppe erstellen",
     "fr": "Créer un groupe",
     "it": "Crea gruppo",
-    "pl": "Utwórz grupę"
+    "pl": "Utwórz grupę",
+    "lo": "ສ້າງກຸ່ມ"
   },
   {
     "pt": "Arquitetura",
     "es": "Arquitectura",
     "de": "Architektur",
     "fr": "Architecture",
+    "lo": "ສະຖາປັດຕະຍະກຳ",
     "it": "Architettura",
     "pl": "Architektura"
   },
@@ -597,7 +671,8 @@
     "de": "Konstruieren",
     "fr": "Construire",
     "it": "Costruisci",
-    "pl": "Buduj"
+    "pl": "Buduj",
+    "lo": "ກໍ່ສ້າງ"
   },
   {
     "pt": "Componente",
@@ -605,7 +680,8 @@
     "de": "Bauteil",
     "fr": "Composant",
     "it": "Componente",
-    "pl": "Komponent"
+    "pl": "Komponent",
+    "lo": "ອົງປະກອບ"
   },
   {
     "pt": "Pilar",
@@ -613,7 +689,8 @@
     "de": "Stütze",
     "fr": "Poteau",
     "it": "Pilastro",
-    "pl": "Słup"
+    "pl": "Słup",
+    "lo": "ເສົາ"
   },
   {
     "pt": "Telhado",
@@ -621,7 +698,8 @@
     "de": "Dach",
     "fr": "Toit",
     "it": "Tetto",
-    "pl": "Dach"
+    "pl": "Dach",
+    "lo": "ຫຼັງຄາ"
   },
   {
     "pt": "Telhado por perímetro",
@@ -629,7 +707,8 @@
     "de": "Dach aus Umriss",
     "fr": "Toit par tracé",
     "it": "Tetto da profilo",
-    "pl": "Dach z obrysu"
+    "pl": "Dach z obrysu",
+    "lo": "ຫຼັງຄາຕາມຂອບເຂດ"
   },
   {
     "pt": "Telhado por face",
@@ -637,7 +716,8 @@
     "de": "Dach aus Fläche",
     "fr": "Toit par face",
     "it": "Tetto da faccia",
-    "pl": "Dach z powierzchni"
+    "pl": "Dach z powierzchni",
+    "lo": "ຫຼັງຄາຕາມໜ້າຜິວ"
   },
   {
     "pt": "Piso",
@@ -645,7 +725,8 @@
     "de": "Boden",
     "fr": "Sol",
     "it": "Pavimento",
-    "pl": "Podłoga"
+    "pl": "Podłoga",
+    "lo": "ພື້ນ"
   },
   {
     "pt": "Piso: Arquitetônico",
@@ -653,7 +734,8 @@
     "de": "Boden: Architektonisch",
     "fr": "Sol : Architectural",
     "it": "Pavimento: Architettonico",
-    "pl": "Podłoga: Architektoniczna"
+    "pl": "Podłoga: Architektoniczna",
+    "lo": "ພື້ນ: ສະຖາປັດຕະຍະກຳ"
   },
   {
     "pt": "Piso: Estrutural (Laje)",
@@ -661,7 +743,8 @@
     "de": "Boden: Tragend (Decke)",
     "fr": "Sol : Structurel (Dalle)",
     "it": "Pavimento: Strutturale (Solaio)",
-    "pl": "Podłoga: Konstrukcyjna (Strop)"
+    "pl": "Podłoga: Konstrukcyjna (Strop)",
+    "lo": "ພື້ນ: ໂຄງສ້າງ (ແຜ່ນພື້ນ)"
   },
   {
     "pt": "Piso por face",
@@ -669,7 +752,8 @@
     "de": "Boden aus Fläche",
     "fr": "Sol par face",
     "it": "Pavimento da faccia",
-    "pl": "Podłoga z powierzchni"
+    "pl": "Podłoga z powierzchni",
+    "lo": "ພື້ນຕາມໜ້າຜິວ"
   },
   {
     "pt": "Sistema de fachada cortina",
@@ -677,7 +761,8 @@
     "de": "Vorhangfassadensystem",
     "fr": "Mur-rideau",
     "it": "Sistema facciata continua",
-    "pl": "System ściany kurtynowej"
+    "pl": "System ściany kurtynowej",
+    "lo": "ລະບົບຝາຜະໜັງກະຈົກ"
   },
   {
     "pt": "Grade de fachada cortina",
@@ -685,7 +770,8 @@
     "de": "Vorhangfassadenraster",
     "fr": "Grille de mur-rideau",
     "it": "Griglia facciata continua",
-    "pl": "Siatka ściany kurtynowej"
+    "pl": "Siatka ściany kurtynowej",
+    "lo": "ຕາໜ່າງຝາຜະໜັງກະຈົກ"
   },
   {
     "pt": "Montante",
@@ -693,7 +779,8 @@
     "de": "Pfosten",
     "fr": "Montant",
     "it": "Montante",
-    "pl": "Słupek"
+    "pl": "Słupek",
+    "lo": "ໂຄງຂອບກະຈົກ"
   },
   {
     "pt": "Circulação",
@@ -701,7 +788,8 @@
     "de": "Zirkulation",
     "fr": "Circulation",
     "it": "Circolazione",
-    "pl": "Cyrkulacja"
+    "pl": "Cyrkulacja",
+    "lo": "ການສັນຈອນ"
   },
   {
     "pt": "Guarda-corpo",
@@ -709,7 +797,8 @@
     "de": "Geländer",
     "fr": "Garde-corps",
     "it": "Parapetto",
-    "pl": "Balustrada"
+    "pl": "Balustrada",
+    "lo": "ຮາວກັນຕົກ"
   },
   {
     "pt": "Escada por lances",
@@ -717,6 +806,7 @@
     "de": "Treppe nach Läufen",
     "fr": "Escalier par volées",
     "it": "Scala per rampe",
-    "pl": "Schody z biegami"
+    "pl": "Schody z biegami",
+    "lo": "ຂັ້ນໄດຕາມຊ່ວງ"
   }
 ]
